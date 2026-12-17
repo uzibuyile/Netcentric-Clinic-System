@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+packages/
+
+# Local configuration and secrets
+.env
+.env.*
+secrets.*
+*.log
+*.bak
+*.mdf
+*.ldf
+
+# Test output
+**/Tests/artifacts/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
