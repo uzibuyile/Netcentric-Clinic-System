@@ -1,0 +1,1 @@
+Final verification: actual-project Debug and Release builds passed through a temporary R: mapping; the mapping was removed. Building via the deeply nested original path fails a legacy NuGet file-existence/path-length check. No folders were moved. All 24 focused checks passed. Clinic SQL was not executed.

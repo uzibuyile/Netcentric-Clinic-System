@@ -1,0 +1,30 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "registration markup compiles",
+      "passed": true
+    },
+    {
+      "check": "notice is above disabled non-submitting button",
+      "passed": true
+    },
+    {
+      "check": "existing patient still signs in by email",
+      "passed": true
+    },
+    {
+      "check": "account page compiles with phone notice",
+      "passed": true
+    },
+    {
+      "check": "account button has no postback handler",
+      "passed": true
+    },
+    {
+      "check": "email change and password actions retained",
+      "passed": true
+    }
+  ]
+}

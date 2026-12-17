@@ -1,0 +1,6 @@
+PASS existing clinic person obtains Identity account without duplicate profile
+PASS resend replaces the displayed code without duplicates
+PASS resend response restarts live countdown
+PASS clinic activation uses Identity reset-token and password workflow
+PASS clinic staff signs in with verified contact and newly set password
+RESULT 5 passed; 0 failed

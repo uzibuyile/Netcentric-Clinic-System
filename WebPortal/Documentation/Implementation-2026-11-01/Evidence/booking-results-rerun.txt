@@ -1,0 +1,28 @@
+PASS doctor selection reads person names
+PASS patient books shared appointment
+PASS identical booking retry returns same record
+PASS changed payload cannot reuse request key
+PASS overlapping doctor booking rejected
+PASS overlapping patient booking rejected
+PASS availability excludes overlap and permits adjacent start
+PASS reschedule can select its original slot
+PASS patient reschedules with rowversion
+PASS stale reschedule rejected
+PASS stale cancellation rejected
+PASS other patient cannot cancel
+PASS other patient cannot read
+PASS patient cancels current revision
+PASS cancelled appointment releases slot
+PASS shared event table records booking lifecycle
+PASS canonical status vocabulary
+PASS doctor can book care as patient
+PASS doctor's own care blocks their provider availability
+PASS provider booking overlapping own patient care rejected
+PASS adjacent doctor work allowed
+PASS patient preview excludes person's provider appointment
+PASS patient booking overlapping provider work rejected
+PASS concurrent conflicting requests save exactly one
+PASS OpeningHours closure removes all candidates
+PASS Missed records do not block shared overlap check
+PASS deleted person omitted from doctor list
+RESULT 27 passed; 0 failed

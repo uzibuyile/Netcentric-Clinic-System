@@ -1,0 +1,7 @@
+PASS registration markup compiles
+PASS notice is above disabled non-submitting button
+PASS existing patient still signs in by email
+PASS account page compiles with phone notice
+PASS account button has no postback handler
+PASS email change and password actions retained
+RESULT 6 passed; 0 failed

@@ -1,57 +1,35 @@
 # Netcentric Clinic System
 
-A database-driven clinic management solution developed as a collaborative software project. This repository contains a C# Windows Forms application for clinic staff and an ASP.NET Web Forms portal for patient-facing and permitted staff workflows.
+A collaborative clinic-management software project containing a Windows desktop application and an ASP.NET Web Forms portal, backed by Microsoft SQL Server. The repository is organised into two independently maintained application areas.
 
-## Project components
+## Applications
 
-- **Desktop application:** C# Windows Forms application for staff operations, including patient administration, appointment scheduling, check-in, consultations, prescriptions, staff administration and reporting.
-- **Web portal:** ASP.NET Web Forms application built with C# and .NET Framework 4.7.2, supporting patient account access, appointment booking and management, permitted patient history access, staff dashboards and operational workflows.
-- **Database:** Microsoft SQL Server, with shared clinic records and SQL migration scripts for compatible deployments.
+- **DesktopApp** — C# Windows Forms application for clinic staff workflows.
+- **WebPortal** — ASP.NET Web Forms application for public-facing and authenticated clinic portal workflows.
 
-## Technology stack
+## Technology
 
-C#, .NET Framework 4.7.2, Windows Forms, ASP.NET Web Forms, Microsoft SQL Server, T-SQL, ADO.NET, Visual Studio 2022, HTML, CSS and JavaScript.
+- C# and .NET Framework
+- Windows Forms and ASP.NET Web Forms
+- Microsoft SQL Server and T-SQL
+- Visual Studio
 
-## Key functionality
+## Project contribution
 
-- Patient registration and profile administration
-- Appointment booking, scheduling, rescheduling and cancellation
-- Appointment check-in and status tracking
-- Patient files and medical history access according to role and assignment
-- Consultation and prescription workflows
-- Staff accounts, role permissions and account security
-- Dashboards, operational tasks and reports
-- Email/OTP notification integration points (provider credentials are not included)
-
-## Contribution
-
-This was a collaborative project. My contribution focused on appointment-management functionality, alongside database integration, testing and debugging activities. The wider codebase is included for project context; this should not be interpreted as sole authorship of every component.
-
-## Repository structure
-
-```text
-DesktopApp/   C# Windows Forms staff application and supporting resources
-WebPortal/    ASP.NET Web Forms portal, SQL migrations and project documentation
-```
+This was a collaborative academic project. My contribution focused on appointment-management functionality, database integration and supporting testing/debugging activities. The repository contains the wider team project for context; it should not be interpreted as sole authorship of every component.
 
 ## Getting started
 
-1. Use **Visual Studio 2022** on Windows with the .NET Framework 4.7.2 developer/targeting pack installed.
-2. Open `DesktopApp/ISTN3AS Front-End Implementation.sln` for the Windows Forms application, or `WebPortal/clinic-management-web.sln` for the web portal.
-3. Restore the NuGet dependencies referenced by each project (`packages.config` for the web project).
-4. Configure a SQL Server database that you are authorised to use. Update the local `App.config` and `Web.config` connection strings for your environment; do not commit credentials.
-5. Review the SQL migration documentation and apply only migrations appropriate to the database version. The web portal migrations assume a compatible existing clinic schema; this repository does not include a production database backup or live patient data.
-6. Configure email/SMS providers only through local or deployment secret storage. Provider delivery is disabled in the committed development configuration.
-
-> The desktop and web projects share a database model. Use a compatible schema and follow migration guidance before running either application. Never point test scripts at a live clinic database.
+1. Open the relevant `.sln` file in Visual Studio on Windows.
+2. Restore the NuGet packages required by the project.
+3. Create a local SQL Server database using the reviewed schema and migration scripts in `WebPortal/Database`. Do not use production or personal data.
+4. Configure a local connection string in your development environment. The checked-in configuration uses a safe placeholder and will not connect until configured.
+5. Configure email/SMS integrations only with credentials stored outside source control (for example, environment variables or a local secrets store).
 
 ## Security and data handling
 
-- Connection strings, API keys, machine keys and provider credentials are not included.
-- Real patient records, database backups, runtime logs, Visual Studio user state and build output are excluded.
-- Use synthetic data for local development and testing.
-- Keep local configuration and secrets outside source control.
+Credentials, local database backups, runtime logs, generated build output, and test artefacts are intentionally excluded. Database seed/test-data scripts are also excluded from this initial source snapshot. Never commit real patient information or live credentials. If any credential previously present in local project files has been used, rotate it before deployment.
 
 ## Notes
 
-This repository is a source-code portfolio snapshot of a collaborative academic project. Deployment, provider delivery and institutional database access require environment-specific configuration and are not represented as turnkey public services.
+The two applications may have different setup requirements and database migration histories. Review the relevant project configuration and migration scripts before running either application. This repository snapshot has been filtered for source-control safety; it has not yet been independently built or tested from a clean clone.

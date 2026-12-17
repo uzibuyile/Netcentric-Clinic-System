@@ -1,0 +1,13 @@
+PASS patient HTTP sign-in
+PASS doctor list renders from Person directory
+PASS date/doctor postback loads time choices
+PASS booking HTTP redirects to appointments
+PASS booking confirmation renders
+PASS patient has reschedule action
+PASS reschedule form opens
+PASS reschedule time list includes original slot
+PASS reschedule HTTP confirmation
+PASS patient has cancel action
+PASS cancel HTTP confirmation
+PASS history retains cancelled appointment
+RESULT 12 passed; 0 failed

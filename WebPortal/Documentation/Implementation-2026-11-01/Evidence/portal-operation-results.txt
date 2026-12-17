@@ -1,0 +1,39 @@
+PASS assigned doctor sees consultation
+PASS assigned doctor sees prescription
+PASS other doctor sees no consultation
+PASS other doctor sees no prescription
+PASS patient denied clinical repository
+PASS receptionist denied prescriptions
+PASS receptionist patient search finds unique patient
+PASS patient search excludes nonmatching records
+PASS patient number search works
+PASS doctor denied patient lookup
+PASS doctor sees own pending task
+PASS doctor pending filter excludes completed task
+PASS doctor cannot see reception task
+PASS receptionist sees own pending task
+PASS receptionist cannot see doctor task
+PASS hospital admin sees both staff tasks
+PASS legacy task GetAll reads shared names
+PASS legacy task GetForStaff scopes actor
+PASS legacy task create denied on website
+PASS legacy task update denied on website
+PASS report date filter totals seeded records
+PASS report canonical statuses sum to total
+PASS report includes cancelled record
+PASS workload contains seeded doctor
+PASS report rejects reversed date range
+PASS report rejects range over year
+PASS receptionist denied operational report
+PASS staff overview contains seeded doctor
+PASS hospital request summary includes fixture
+PASS system admin account search exact staff number
+PASS account search excludes unmatched records
+PASS hospital admin denied security account overview
+PASS system admin security events reads fixture
+PASS system notification status contains suppressed aggregate
+PASS hospital admin denied system status
+PASS doctor activity shared joins execute with consultation fixture
+PASS all staff activity shared joins execute with prescription fixture
+FIXTURE tag=Portal6765bb5998 patient=19 doctor=1 receptionist=2 hospitalAdmin=3 systemAdmin=4 otherDoctor=18 appointment=14 date=2026-12-16
+RESULT 37 passed; 0 failed

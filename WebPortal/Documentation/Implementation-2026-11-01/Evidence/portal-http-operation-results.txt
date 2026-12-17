@@ -1,0 +1,15 @@
+PASS doctor opens populated assigned clinical page
+PASS doctor denied other doctor appointment HTTP
+PASS doctor pending task filter submits own records
+PASS reception pending task filter excludes doctor tasks
+PASS reception patient lookup filter submits and displays match
+PASS reception patient filter empty state
+PASS hospital report date filters render populated workload
+PASS hospital invalid report range returns specific validation
+PASS hospital staff overview displays seeded staff
+PASS hospital request summary displays pending request
+PASS system account filter displays matching staff
+PASS system security view displays seeded event
+PASS system notification health renders suppressed messages
+PASS unsupported portal write post rejected HTTP
+RESULT 14 passed; 0 failed

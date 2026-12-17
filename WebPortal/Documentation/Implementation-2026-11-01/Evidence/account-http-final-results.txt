@@ -1,0 +1,28 @@
+PASS Account page /sign-in
+PASS Account page /register
+PASS Account page /forgot-password
+PASS Account page /activate-account
+PASS Account page /activate-staff-account
+PASS Account page /Account/Confirm
+PASS Account page /Account/Lockout
+PASS Account page /Account/RegisterExternalLogin
+PASS Account page /Account/TwoFactorAuthenticationSignIn
+PASS private Account page guards /account
+PASS private Account page guards /Account/ManagePassword
+PASS private Account page guards /Account/AddPhoneNumber
+PASS private Account page guards /Account/ManageLogins
+PASS registration reaches Account verification
+PASS website account is active before contact verification
+PASS website registration uses verification, not activation purpose
+PASS development OTP remains visible on refresh
+PASS development OTP appears only once
+PASS unverified account needs correct password to resume verification
+PASS correct password resumes pending verification without activation
+PASS registration created no clinic patient file
+PASS registration activation reaches confirmation
+PASS registered phone verified for sign-in
+PASS optional email remains unverified
+PASS patient login opens patient workspace
+PASS Account summary is private and usable
+FAIL unexpected Development-only OTP was not returned to the test browser console
+RESULT 26 passed; 1 failed

@@ -1,0 +1,6 @@
+PowerShell parsed: no errors. Significant tokens unchanged (excluding whitespace/newlines/statement separators).
+XML content unchanged: Tests\Clinic.Tests.csproj
+XML content unchanged: Worker\Clinic.Worker.csproj
+Final actual PowerShell parsed; significant tokens identical to original.
+README wording unchanged; source paragraphs wrapped.
+Formatting smoke: website + migrated tests builds passed; --public suite19/0; owned synthetic DB cleaned up.

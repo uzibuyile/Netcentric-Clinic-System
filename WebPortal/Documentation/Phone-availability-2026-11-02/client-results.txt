@@ -1,0 +1,12 @@
+PASS blank optional phone has no notice
+PASS empty/prefix stays optional: "+27"
+PASS empty/prefix stays optional: "+27 "
+PASS empty/prefix stays optional: ""
+PASS typed/pasted number shows notice: 0821234567
+PASS typed/pasted number shows notice: +27821234567
+PASS typed/pasted number shows notice: +27 82 123 4567
+PASS clearing phone hides notice
+PASS no verification network calls
+PASS requested message is above Send code
+PASS native button cannot submit or send
+RESULT 11 passed; no network requests.

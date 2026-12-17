@@ -1,0 +1,3 @@
+PASS formatted 34 ASPX pages; all text, controls and attribute values preserved; original copies saved.
+PASS compacted short text-only elements on 34 pages; expanded controls remain indented.
+PASS kept server list-item values exact on 2 pages; event validation remains enabled.

@@ -1,0 +1,105 @@
+PASS postal paste accepts digits only
+PASS phone paste rejects letters
+PASS personal details 580: card inside window and bounded
+PASS personal details 580: no horizontal form scrollbar
+PASS personal details 580: bounded buttons
+PASS personal details 580: bounded inputs
+PASS personal details 580: primary action inside compact footer
+PASS last field remains reachable 580
+PASS personal details 780: card inside window and bounded
+PASS personal details 780: no horizontal form scrollbar
+PASS personal details 780: bounded buttons
+PASS personal details 780: bounded inputs
+PASS personal details 780: primary action inside compact footer
+PASS last field remains reachable 780
+PASS personal details 1920: card inside window and bounded
+PASS personal details 1920: no horizontal form scrollbar
+PASS personal details 1920: bounded buttons
+PASS personal details 1920: bounded inputs
+PASS personal details 1920: primary action inside compact footer
+PASS last field remains reachable 1920
+PASS account menu maximized: card inside window and bounded
+PASS account menu maximized: no horizontal form scrollbar
+PASS account menu maximized: bounded buttons
+PASS account menu maximized: bounded inputs
+PASS account menu maximized: primary action inside compact footer
+PASS view-only dialog has one Close action
+PASS Close does not validate session or contact database
+PASS password requirements visible on focus
+PASS password editor: card inside window and bounded
+PASS password editor: no horizontal form scrollbar
+PASS password editor: bounded buttons
+PASS password editor: bounded inputs
+PASS password editor: primary action inside compact footer
+PASS Staff: blank lookup blocked on form
+PASS Staff: lookup remains usable after invalid input
+PASS Staff: no validation popup
+PASS Staff: ID paste rejects letters
+PASS Staff: name paste rejects numbers
+PASS Staff: birth date populated from valid ID
+PASS Staff: gender populated from valid ID
+PASS Staff: date typing rejects letters
+PASS Staff: invalid save blocked before worker
+PASS Staff 580: card inside window and bounded
+PASS Staff 580: no horizontal form scrollbar
+PASS Staff 580: bounded buttons
+PASS Staff 580: bounded inputs
+PASS Staff 580: primary action inside compact footer
+PASS Staff 780: card inside window and bounded
+PASS Staff 780: no horizontal form scrollbar
+PASS Staff 780: bounded buttons
+PASS Staff 780: bounded inputs
+PASS Staff 780: primary action inside compact footer
+PASS Staff 1920: card inside window and bounded
+PASS Staff 1920: no horizontal form scrollbar
+PASS Staff 1920: bounded buttons
+PASS Staff 1920: bounded inputs
+PASS Staff 1920: primary action inside compact footer
+PASS Patients: blank lookup blocked on form
+PASS Patients: lookup remains usable after invalid input
+PASS Patients: no validation popup
+PASS Patients: ID paste rejects letters
+PASS Patients: name paste rejects numbers
+PASS Patients: birth date populated from valid ID
+PASS Patients: gender populated from valid ID
+PASS Patients: date typing rejects letters
+PASS Patients: invalid save blocked before worker
+PASS Patients 580: card inside window and bounded
+PASS Patients 580: no horizontal form scrollbar
+PASS Patients 580: bounded buttons
+PASS Patients 580: bounded inputs
+PASS Patients 580: primary action inside compact footer
+PASS Patients 780: card inside window and bounded
+PASS Patients 780: no horizontal form scrollbar
+PASS Patients 780: bounded buttons
+PASS Patients 780: bounded inputs
+PASS Patients 780: primary action inside compact footer
+PASS Patients 1920: card inside window and bounded
+PASS Patients 1920: no horizontal form scrollbar
+PASS Patients 1920: bounded buttons
+PASS Patients 1920: bounded inputs
+PASS Patients 1920: primary action inside compact footer
+PASS invalid input never prepares or starts worker
+PASS specific inline validation message
+PASS invalid field receives focus
+PASS corrected input can save without reopening
+PASS worker failure displayed specifically
+PASS worker failure retains editable form
+PASS errors remain one line without border
+PASS multiline failure flattened to one line
+PASS specialisation minimum uses reusable input validation
+PASS shift required uses reusable input validation
+PASS unsupported administrator type uses reusable input validation
+PASS address minimum uses reusable input validation
+PASS consultation description required uses reusable input validation
+PASS symptoms required uses reusable input validation
+PASS diagnosis required uses reusable input validation
+PASS medication required uses reusable input validation
+PASS dosage minimum uses reusable input validation
+PASS prescription date order uses reusable input validation
+PASS visit reason minimum uses reusable input validation
+PASS task title minimum uses reusable input validation
+PASS archive reason minimum uses reusable input validation
+PASS rejection reason minimum uses reusable input validation
+PASS decision note maximum uses reusable input validation
+RESULT 104 passed; no database connection or provider settings used.

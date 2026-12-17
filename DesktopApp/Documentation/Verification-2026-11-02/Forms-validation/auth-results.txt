@@ -1,0 +1,43 @@
+PASS no photograph on authentication screens
+PASS welcoming clinic text
+PASS clinic logo retained
+PASS no detached footer button
+PASS sign-in 900: no horizontal form scrolling
+PASS sign-in 900: bounded buttons
+PASS sign-in 900: bounded inputs
+PASS sign-in 900: form card stays inside window
+PASS sign-in 1080: no horizontal form scrolling
+PASS sign-in 1080: bounded buttons
+PASS sign-in 1080: bounded inputs
+PASS sign-in 1080: form card stays inside window
+PASS sign-in 1920: no horizontal form scrolling
+PASS sign-in 1920: bounded buttons
+PASS sign-in 1920: bounded inputs
+PASS sign-in 1920: form card stays inside window
+PASS password initially hidden
+PASS password visibility control works
+PASS password hides again
+PASS recovery: no horizontal form scrolling
+PASS recovery: bounded buttons
+PASS recovery: bounded inputs
+PASS recovery: form card stays inside window
+PASS return navigation retained
+PASS activation: no horizontal form scrolling
+PASS activation: bounded buttons
+PASS activation: bounded inputs
+PASS activation: form card stays inside window
+PASS return navigation retained
+PASS verification: no horizontal form scrolling
+PASS verification: bounded buttons
+PASS verification: bounded inputs
+PASS verification: form card stays inside window
+PASS resend countdown retained
+PASS OTP typing and paste restrictions retained
+PASS minimum password requirements card retained
+PASS compact verification: no horizontal form scrolling
+PASS compact verification: bounded buttons
+PASS compact verification: bounded inputs
+PASS compact verification: form card stays inside window
+PASS verification action reachable in compact window
+PASS return to sign-in flow
+RESULT 42 layout checks passed; no database or provider calls.

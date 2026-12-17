@@ -1,0 +1,16 @@
+PASS Account page /sign-in
+PASS Account page /register
+PASS Account page /forgot-password
+PASS Account page /activate-account
+PASS Account page /activate-staff-account
+PASS Account page /Account/Confirm
+PASS Account page /Account/Lockout
+PASS Account page /Account/RegisterExternalLogin
+PASS Account page /Account/TwoFactorAuthenticationSignIn
+PASS private Account page guards /account
+PASS private Account page guards /Account/ManagePassword
+PASS private Account page guards /Account/AddPhoneNumber
+PASS private Account page guards /Account/ManageLogins
+FAIL registration reaches Account verification
+FAIL unexpected Development OTP was not rendered on verification page
+RESULT 13 passed; 2 failed

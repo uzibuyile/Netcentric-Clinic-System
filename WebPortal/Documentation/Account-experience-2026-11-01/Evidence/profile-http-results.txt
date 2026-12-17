@@ -1,0 +1,33 @@
+PASS registration displays DOB gender and optional address
+PASS registration reaches verification
+PASS development OTP remains on page
+PASS posted gender cannot override ID-derived gender
+PASS posted corrected birth century persisted
+PASS optional registration address persisted
+PASS verification completes
+PASS new patient signs in
+PASS all four numbered cards are actual links
+PASS Today card has filtered destination
+PASS Today destination selects matching filter
+PASS Upcoming card has filtered destination
+PASS Upcoming destination selects matching filter
+PASS Completed card has filtered destination
+PASS Completed destination selects matching filter
+PASS Cancelled card has filtered destination
+PASS Cancelled destination selects matching filter
+PASS account uses dedicated responsive layout
+PASS account has normal navigation and dashboard return
+PASS account shows existing birth date
+PASS advanced deletion starts collapsed
+PASS deletion describes retained clinic records
+PASS /Account/ManagePassword has account return navigation
+PASS /Account/AddPhoneNumber has account return navigation
+PASS /Account/ManageLogins has account return navigation
+PASS personal details save succeeds
+PASS personal details persist to Person and Address
+PASS deletion requires explicit checkbox
+PASS deletion rejects wrong password
+PASS deletion signs out and confirms disabled login
+PASS disabled session cannot return to account
+PASS disabled account retains patient record
+RESULT 32 passed; 0 failed

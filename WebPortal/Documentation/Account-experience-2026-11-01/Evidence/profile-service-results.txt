@@ -1,0 +1,42 @@
+PASS ID calculates 2006 date
+PASS ID calculates 2005 date
+PASS ID male marker
+PASS ID female marker
+PASS invalid ID has no calculated date or gender
+PASS confirmed century correction accepted
+PASS mismatched birthday rejected
+PASS future birth date rejected
+PASS leap birthday calculated
+PASS invalid corrected leap century rejected
+PASS registration saves date of birth
+PASS registration saves derived gender
+PASS registration permits no address
+PASS registration creates no patient file
+PASS own profile persists corrected century
+PASS own profile saves address link
+PASS address fields round trip
+PASS stale profile write rejected
+PASS stale address creation rolls back
+PASS partial address rejected
+PASS postal letters rejected
+PASS registration stores supplied century
+PASS registration stores optional address
+PASS registration stores female marker
+PASS existing blank profile can be completed
+PASS unchanged address does not create duplicate
+PASS dual profile has two eligible workspaces
+PASS disable requires confirmation
+PASS disable requires current password
+PASS failed disable leaves account active
+PASS delete action disables account
+PASS disable rotates security stamp
+PASS disable invalidates old session
+PASS disable blocks both profiles
+PASS disabled login denied
+PASS person retained
+PASS patient retained
+PASS staff retained
+PASS contact retained
+PASS disable audit recorded
+PASS disabled profile cannot be edited
+RESULT 41 passed; 0 failed

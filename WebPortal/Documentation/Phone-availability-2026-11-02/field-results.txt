@@ -1,0 +1,8 @@
+PASS ID-derived gender saved to Person
+PASS selected race saved to Patient
+PASS phone contact remains unverified
+PASS registration creates no phone OTP
+PASS registration remains active without clinic activation
+PASS manual column check preserves gender on repeat
+PASS manual column check preserves race on repeat
+RESULT 7 passed; owned fixture retained, no clinic database or delivery.

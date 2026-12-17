@@ -1,0 +1,90 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Public.Master.cs" Inherits="clinic_management_web.MasterPages.PublicMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#009EFF" />
+    <title><%: string.IsNullOrWhiteSpace(Page.Title) ? "Reservoir Hills Clinic" : Page.Title + " | Reservoir Hills Clinic" %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link runat="server" href="~/Content/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/css/clinic-theme.css?v=2" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/css/form-feedback.css?v=2" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/css/form-validation.css?v=1" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/images/reservoir-hills-clinic-logo.svg" rel="icon" type="image/svg+xml" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body class="clinic-public">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <form id="publicClinicForm" runat="server">
+        <asp:ScriptManager ID="PublicScriptManager" runat="server" />
+
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg clinic-nav" aria-label="Primary navigation">
+                <div class="container clinic-container">
+                    <a class="clinic-brand" runat="server" href="~/Default.aspx" aria-label="Reservoir Hills Clinic home">
+                        <span class="clinic-brand-mark" aria-hidden="true"><img runat="server" src="~/Content/images/reservoir-hills-clinic-logo.svg" alt="" /></span>
+                        <span>
+                            <strong>Reservoir Hills</strong>
+                            <small>Health Care Clinic</small>
+                        </span>
+                    </a>
+                    <button class="navbar-toggler clinic-nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#publicNavigation" aria-controls="publicNavigation" aria-expanded="false" aria-label="Open navigation">
+                        <span></span><span></span><span></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="publicNavigation">
+                        <ul class="navbar-nav clinic-nav-links mx-auto">
+                            <li class="nav-item"><a class="nav-link" runat="server" href="~/Default.aspx">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" runat="server" href="~/About.aspx">About</a></li>
+                            <li class="nav-item"><a class="nav-link" runat="server" href="~/Services.aspx">Services</a></li>
+                           <li class="nav-item"><a class="nav-link" runat="server" href="~/Contact.aspx">Contact</a></li>
+                        </ul>
+                        <div class="clinic-nav-actions">
+                            <a class="nav-login" runat="server" href="~/sign-in">Log in</a>
+                            <a class="btn btn-clinic-primary btn-nav-cta" runat="server" href="~/appointments/book">Book appointment</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main id="main-content" tabindex="-1">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+
+        <footer class="clinic-footer">
+            
+            <div class="container clinic-container clinic-footer-grid">
+                <section aria-labelledby="footer-clinic-title">
+                    <h2 id="footer-clinic-title">Reservoir Hills Clinic</h2>
+                    <p>Public clinic information for Reservoir Hills, Durban.</p>
+                </section>
+                <section aria-labelledby="footer-hours-title">
+                    <h2 id="footer-hours-title">Opening hours</h2>
+                    <p><%= OpeningHoursMarkup(false) %></p>
+                    <p>Please call before travelling to confirm current hours.</p>
+                </section>
+                <section aria-labelledby="footer-contact-title">
+                    <h2 id="footer-contact-title">Contact</h2>
+                    <p><a href="tel:+27312624912">031 262 4912</a><br />9 Battersea Ave, Reservoir Hills</p>
+                </section>
+                <section aria-labelledby="footer-links-title">
+                    <h2 id="footer-links-title">Patient portal</h2>
+                    <p><a runat="server" href="~/sign-in">Sign in</a><br /><a runat="server" href="~/register">Create an account</a><br /><a runat="server" href="~/PrivacyPolicy.aspx">Privacy Policy</a> · <a runat="server" href="~/TermsOfUse.aspx">Terms of Use</a><br /><a runat="server" href="~/AppointmentPolicy.aspx">Appointment policy</a> · <a runat="server" href="~/Accessibility.aspx">Accessibility</a></p>
+                </section>
+            </div>
+            <div class="container clinic-container clinic-footer-bottom">
+                <p>&copy; <asp:Literal ID="CurrentYear" runat="server" /> Reservoir Hills Clinic. All rights reserved.</p>
+            </div>
+        </footer>
+    </form>
+    <script src="<%: ResolveUrl("~/Scripts/bootstrap.bundle.min.js") %>"></script>
+    <script src="<%: ResolveUrl("~/Scripts/portal-forms.js") %>?v=8"></script>
+    <script src="<%: ResolveUrl("~/Scripts/form-validation.js") %>?v=1"></script>
+</body>
+</html>
+
+

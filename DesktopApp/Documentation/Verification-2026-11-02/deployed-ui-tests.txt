@@ -1,0 +1,35 @@
+PASS visible controls rendered auth-preview.png
+PASS native logo control constructs
+PASS auth logo is at top left
+PASS visible controls rendered otp-preview.png
+PASS visible OTP resend countdown
+PASS OTP paste excludes letters
+PASS name paste excludes digits
+PASS ID paste excludes letters
+PASS password starts hidden
+PASS visible controls rendered patient-form-preview.png
+PASS phone Send code has no enabled action
+PASS visible controls rendered workspace-preview.png
+PASS dashboard cards render after database load
+PASS visible controls rendered staff-list-preview.png
+PASS dashboard card opens interactive record grid
+PASS visible controls rendered staff-editor.png
+PASS separate editor constructs Staff
+PASS editor modal navigation Staff
+PASS visible controls rendered patient-editor.png
+PASS separate editor constructs Patients
+PASS editor modal navigation Patients
+PASS visible controls rendered booking-editor.png
+PASS separate editor constructs Appointments
+PASS new record requires deliberate lookup selection Appointments
+PASS editor modal navigation Appointments
+PASS visible controls rendered consultation-editor.png
+PASS separate editor constructs Consultations
+PASS editor modal navigation Consultations
+PASS visible controls rendered prescription-editor.png
+PASS separate editor constructs Prescriptions
+PASS editor modal navigation Prescriptions
+PASS visible controls rendered task-editor.png
+PASS separate editor constructs Tasks
+PASS new record requires deliberate lookup selection Tasks
+PASS editor modal navigation Tasks

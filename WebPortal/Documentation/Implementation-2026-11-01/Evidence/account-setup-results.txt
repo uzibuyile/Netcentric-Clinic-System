@@ -1,0 +1,50 @@
+PASS shared PBKDF2 password verifies
+PASS wrong password denied
+PASS unsupported password scheme denied
+PASS malformed hash denied
+PASS Patient verified cellphone login
+PASS Patient normalized email login
+PASS Doctor verified cellphone login
+PASS Doctor normalized email login
+PASS dual profile opens staff first
+PASS patient disable leaves staff eligible
+PASS Receptionist verified cellphone login
+PASS Receptionist normalized email login
+PASS HospitalAdmin verified cellphone login
+PASS HospitalAdmin normalized email login
+PASS SystemAdmin verified cellphone login
+PASS SystemAdmin normalized email login
+PASS unverified contact cannot sign in
+PASS unverified contact cannot reset
+PASS pending staff can begin activation
+PASS OTP durable before verification
+PASS 60-second resend limit
+PASS OTP wrong attempt 1
+PASS OTP wrong attempt 2
+PASS OTP wrong attempt 3
+PASS OTP wrong attempt 4
+PASS OTP wrong attempt 5
+PASS five OTP attempts exhaust challenge
+PASS activation consumes OTP atomically
+PASS used OTP rejected
+PASS activated shared staff password works
+PASS password change invalidates pending OTP
+PASS password change invalidates prior workspace
+PASS bad password 1
+PASS bad password 2
+PASS bad password 3
+PASS bad password 4
+PASS bad password 5
+PASS five failures create shared 15-minute lock
+PASS correct password blocked during lockout
+PASS login works after lock expiry
+PASS expired OTP denied
+PASS old contact remains until verification
+PASS contact change accepted with OTP
+PASS old contact no longer signs in
+PASS verified replacement signs in
+PASS contact change invalidates old session
+PASS ten sends per shared account purpose hour
+PASS no patient files created online
+RESULT 48 passed; 0 failed
+Synthetic Account test site prepared on localhost:51009. No clinic connection was used.

@@ -1,0 +1,9 @@
+Initial run — 1 November 2026
+PASS queue uses canonical Notification
+PASS queue uses verified shared contact
+PASS repeat queue is idempotent
+PASS opt-out queued as Suppressed
+FAIL unexpected Cannot resolve the collation conflict between SQL_Latin1_General_CP1_CI_AS and Latin1_General_100_BIN2 in the equal to operation.
+RESULT 4 passed; 1 failed
+Removed exact owned synthetic database ClinicNotificationTest_20261101050646671. Clinic DB not used.
+Correction: explicitly collate Notification.Recipient when comparing with BIN2 canonical PersonContact.NormalizedValue.

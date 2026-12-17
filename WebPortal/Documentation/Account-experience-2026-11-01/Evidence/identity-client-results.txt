@@ -1,0 +1,13 @@
+PASS empty ID leaves derived fields empty
+PASS DOB populates immediately
+PASS male gender populates immediately
+PASS matching century correction allowed
+PASS unchanged ID preserves corrected century
+PASS mismatched birthday rejected immediately
+PASS changed ID recalculates DOB
+PASS female gender populates immediately
+PASS pasted letters removed before date validation
+PASS partial ID clears old values
+PASS leap date calculated
+PASS future DOB refused
+RESULT 12 passed; 0 failed

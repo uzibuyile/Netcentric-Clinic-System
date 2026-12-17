@@ -1,0 +1,45 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Patient.Master.cs" Inherits="clinic_management_web.MasterPages.PatientMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#009EFF" />
+    <title><%: string.IsNullOrWhiteSpace(Page.Title) ? "Patient portal" : Page.Title + " | Patient portal" %></title>
+    <link runat="server" href="~/Content/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/css/clinic-theme.css?v=1" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/images/reservoir-hills-clinic-logo.svg" rel="icon" type="image/svg+xml" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body class="clinic-patient">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <form id="patientPortalForm" runat="server">
+        <asp:ScriptManager ID="PatientScriptManager" runat="server" />
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg clinic-nav clinic-nav-patient" aria-label="Patient portal navigation">
+                <div class="container clinic-container">
+                    <a class="clinic-brand" runat="server" href="~/portal">
+                        <span class="clinic-brand-mark" aria-hidden="true"><img runat="server" src="~/Content/images/reservoir-hills-clinic-logo.svg" alt="" /></span>
+                        <span><strong>Reservoir Hills</strong><small>Patient portal</small></span>
+                    </a>
+                    <button class="navbar-toggler clinic-nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#patientNavigation" aria-controls="patientNavigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+                    <div class="collapse navbar-collapse" id="patientNavigation">
+                        <ul class="navbar-nav clinic-nav-links mx-auto">
+                            <li class="nav-item"><a class="nav-link" runat="server" href="~/portal">Dashboard</a></li>
+                            <li class="nav-item"><a class="nav-link" runat="server" href="~/appointments">My appointments</a></li>
+                            <li class="nav-item"><a class="nav-link" runat="server" href="~/appointments/book">Book appointment</a></li>
+                        </ul>
+                        <div class="clinic-nav-actions patient-nav-actions">
+                            <span class="patient-greeting">Hello, <asp:Literal ID="PatientNameLiteral" runat="server" /></span>
+                            <asp:LinkButton ID="LogoutButton" runat="server" CssClass="nav-login" CausesValidation="false" OnClick="LogoutButton_Click">Sign out</asp:LinkButton>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main id="main-content" class="patient-page-shell" tabindex="-1"><asp:ContentPlaceHolder ID="MainContent" runat="server" /></main>
+    </form>
+    <script src="<%: ResolveUrl("~/Scripts/bootstrap.bundle.min.js") %>"></script>
+</body>
+</html>

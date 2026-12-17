@@ -1,0 +1,380 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="clinic_management_web.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%: string.IsNullOrWhiteSpace(Page.Title) ? "Reservoir Hills Clinic" : Page.Title + " | Reservoir Hills Clinic" %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link runat="server" href="~/Content/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/Site.css?v=5" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/css/portal-theme.css?v=7" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/css/form-feedback.css?v=2" rel="stylesheet" type="text/css" />
+    <link runat="server" href="~/Content/css/form-validation.css?v=1" rel="stylesheet" type="text/css" />
+    <asp:PlaceHolder runat="server"><%: Scripts.Render("~/bundles/modernizr") %></asp:PlaceHolder>
+    <link runat="server" href="~/Content/images/reservoir-hills-clinic-logo.svg" rel="icon" type="image/svg+xml" />
+</head>
+<body class="clinic-portal">
+    <form runat="server">
+        <asp:ScriptManager runat="server" EnablePageMethods="true">
+            <Scripts>
+                <asp:ScriptReference Name="MsAjaxBundle" />
+                <asp:ScriptReference Name="jquery" />
+                <asp:ScriptReference Name="WebForms.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebForms.js" />
+                <asp:ScriptReference Name="WebUIValidation.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebUIValidation.js" />
+                <asp:ScriptReference Name="MenuStandards.js" Assembly="System.Web" Path="~/Scripts/WebForms/MenuStandards.js" />
+                <asp:ScriptReference Name="GridView.js" Assembly="System.Web" Path="~/Scripts/WebForms/GridView.js" />
+                <asp:ScriptReference Name="DetailsView.js" Assembly="System.Web" Path="~/Scripts/WebForms/DetailsView.js" />
+                <asp:ScriptReference Name="TreeView.js" Assembly="System.Web" Path="~/Scripts/WebForms/TreeView.js" />
+                <asp:ScriptReference Name="WebParts.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebParts.js" />
+                <asp:ScriptReference Name="Focus.js" Assembly="System.Web" Path="~/Scripts/WebForms/Focus.js" />
+                <asp:ScriptReference Name="WebFormsBundle" />
+            </Scripts>
+        </asp:ScriptManager>
+
+        <asp:Panel ID="AuthBranding" runat="server" CssClass="auth-brandbar" Visible="false">
+            <a class="auth-home-logo" runat="server" href="~/" aria-label="Reservoir Hills Clinic home">
+                <img runat="server" src="~/Content/images/reservoir-hills-clinic-logo.svg" alt="Reservoir Hills Clinic" />
+            </a>
+        </asp:Panel>
+
+        <nav id="SiteNav" runat="server" class="navbar navbar-expand-lg navbar-light bg-white">
+            <div class="container">
+                <a class="navbar-brand" runat="server" href="~/Default.aspx">
+                    <span class="brand-icon" aria-hidden="true"><img runat="server" src="~/Content/images/reservoir-hills-clinic-logo.svg" alt="" /></span>
+                    <strong>Reservoir Hills Clinic</strong>
+                </a>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" title="Toggle navigation" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div id="navbarSupportedContent" class="collapse navbar-collapse d-lg-inline-flex justify-content-between">
+                    <ul class="navbar-nav">
+                        <li id="HomeNav" runat="server" class="nav-item"><a class="nav-link" runat="server" href="~/Default.aspx">Home</a></li>
+                        <li id="AboutNav" runat="server" class="nav-item"><a class="nav-link" runat="server" href="~/About.aspx">About</a></li>
+                        <li id="ContactNav" runat="server" class="nav-item"><a class="nav-link" runat="server" href="~/Contact.aspx">Contact</a></li>
+                        <li id="FaqNav" runat="server" class="nav-item"><a class="nav-link" runat="server" href="~/FAQ.aspx">FAQ</a></li>
+
+                        <li id="DashboardNav" runat="server" class="nav-item" visible="false"><a class="nav-link" runat="server" href="~/portal">Dashboard</a></li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li id="LoginNav" runat="server" class="nav-item"><a class="nav-link" runat="server" href="~/sign-in">Log In</a></li>
+                        <li id="SignUpNav" runat="server" class="nav-item"><a class="nav-link nav-cta" runat="server" href="~/register">Sign Up</a></li>
+                        <li id="BookAppointmentNav" runat="server" class="nav-item"><a class="nav-link nav-cta" runat="server" href="~/appointments/book">Book Appointment</a></li>
+
+                        <li id="AppointmentsNav" runat="server" class="nav-item dropdown" visible="false">
+                            <a class="nav-link dropdown-toggle" href="#" id="AppointmentsDropdownToggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">My Appointments</a>
+                            <ul class="dropdown-menu" aria-labelledby="AppointmentsDropdownToggle">
+                                <li><a class="dropdown-item" runat="server" href="~/appointments/book">Book Appointment</a></li>
+                                <li><a class="dropdown-item" runat="server" href="~/appointments">Update / Cancel</a></li>
+                            </ul>
+                        </li>
+                        <li id="StaffToolsNav" runat="server" class="nav-item dropdown" visible="false">
+                            <a class="nav-link dropdown-toggle" href="#" id="StaffToolsDropdownToggle" role="button" data-bs-toggle="dropdown" aria-expanded="false"><asp:Literal ID="StaffToolsLabel" runat="server" Text="Staff Tools" /></a>
+                            <ul class="dropdown-menu" aria-labelledby="StaffToolsDropdownToggle">
+                                <li id="StaffAppointmentsMenuItem" runat="server"><a class="dropdown-item" runat="server" href="~/appointments"><asp:Literal ID="StaffAppointmentsMenuItemLabel" runat="server" Text="Appointments" /></a></li>
+                                <li id="BookForPatientMenuItem" runat="server" visible="false"><a class="dropdown-item" runat="server" href="~/appointments/book">Book for Patient</a></li>
+                                <li id="ManagePatientsMenuItem" runat="server" visible="false"><a class="dropdown-item" runat="server" href="~/records/patients">Manage Patients</a></li>
+                                <li id="StaffTasksMenuItem" runat="server"><a class="dropdown-item" runat="server" href="~/admin/tasks"><asp:Literal ID="StaffTasksMenuItemLabel" runat="server" Text="My Tasks" /></a></li>
+                                <li id="StaffAccountsMenuItem" runat="server" visible="false"><a class="dropdown-item" runat="server" href="~/admin/accounts">Staff Accounts</a></li>
+                            </ul>
+                        </li>
+                        <li id="AccountNav" runat="server" class="nav-item nav-account" visible="false"><a runat="server" href="~/account" class="nav-link"><asp:Literal ID="CurrentUserLiteral" runat="server" /></a></li>
+                        <li id="LogoutNav" runat="server" class="nav-item" visible="false"><asp:LinkButton ID="LogoutButton" runat="server" CssClass="nav-link" CausesValidation="false" OnClick="LogoutButton_Click">Sign Out</asp:LinkButton></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container body-content">
+            <asp:Panel ID="GlobalStatusMessage" runat="server" Visible="false" CssClass="alert auth-feedback" role="status" aria-live="polite" tabindex="-1" />
+            <asp:Literal ID="AccountNavigation" runat="server" />
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+        <footer>
+            <div class="container footer-content">
+                <p>&copy; <%: DateTime.Now.Year %> Reservoir Hills Clinic. All rights reserved.</p>
+                <ul class="footer-links">
+                    <li><a runat="server" href="~/FAQ.aspx">FAQ</a></li>
+                    <li><a runat="server" href="~/Contact.aspx">Contact</a></li>
+                    <li><a runat="server" href="~/PrivacyPolicy.aspx">Privacy Policy</a></li>
+                    <li><a runat="server" href="~/TermsOfUse.aspx">Terms of Use</a></li>
+                </ul>
+            </div>
+        </footer>
+    </form>
+    <div id="FormLoadingState" class="form-loading-state" aria-hidden="true" role="status" aria-live="polite">
+        <div class="form-loading-panel">
+            <svg class="form-loading-ecg" viewBox="0 0 560 120" aria-hidden="true" preserveAspectRatio="none">
+                <path class="form-loading-ecg-track" d="M0 60H118l20-18 23 50 27-78 29 46h343" />
+                <path class="form-loading-ecg-pulse" d="M0 60H118l20-18 23 50 27-78 29 46h343" />
+            </svg>
+            <p>Processing securely</p>
+        </div>
+    </div>
+    <script src="<%: ResolveUrl("~/Scripts/bootstrap.bundle.min.js") %>?v=2"></script>
+    <script src="<%: ResolveUrl("~/Scripts/portal-forms.js") %>?v=8"></script>
+    <script src="<%: ResolveUrl("~/Scripts/form-validation.js") %>?v=1"></script>
+    <script>
+        (function () {
+            function initialisePasswordToggles() {
+                if (window.ClinicPasswordToggles) window.ClinicPasswordToggles.initialise();
+            }
+
+            function isEditingKey(event) {
+                return event.ctrlKey || event.metaKey || event.altKey
+                    || event.key === "Backspace" || event.key === "Delete" || event.key === "Tab"
+                    || event.key === "ArrowLeft" || event.key === "ArrowRight" || event.key === "Home" || event.key === "End";
+            }
+
+            function initialiseDigitsOnlyInputs() {
+                var inputs = document.querySelectorAll("[data-digits-only]");
+                for (var index = 0; index < inputs.length; index++) {
+                    (function (input) {
+                        var exactLength = parseInt(input.getAttribute("data-exact-digits"), 10) || 0;
+                        function sanitise() {
+                            var maximum = input.maxLength > 0 ? input.maxLength : exactLength;
+                            var digits = input.value.replace(/\D/g, "");
+                            if (maximum > 0) { digits = digits.slice(0, maximum); }
+                            if (input.value !== digits) { input.value = digits; }
+
+                            if (exactLength > 0 && digits.length > 0 && digits.length !== exactLength) {
+                                input.setCustomValidity("Enter exactly " + exactLength + " digits.");
+                            } else {
+                                input.setCustomValidity("");
+                            }
+                        }
+
+                        input.addEventListener("keydown", function (event) {
+                            if (!isEditingKey(event) && event.key.length === 1 && !/\d/.test(event.key)) { event.preventDefault(); }
+                        });
+                        input.addEventListener("input", sanitise);
+                        input.addEventListener("blur", sanitise);
+                        sanitise();
+                    }(inputs[index]));
+                }
+            }
+
+            function formatSouthAfricanPhone(rawValue) {
+                var digits = (rawValue || "").replace(/\D/g, "");
+                if (digits.indexOf("27") === 0) { digits = digits.substring(2); }
+                // Also handle a local number pasted after the fixed +27 prefix.
+                if (digits.indexOf("0") === 0) { digits = digits.substring(1); }
+                digits = digits.substring(0, 9);
+
+                var result = "+27";
+                if (digits.length > 0) { result += " " + digits.substring(0, 2); }
+                if (digits.length > 2) { result += " " + digits.substring(2, 5); }
+                if (digits.length > 5) { result += " " + digits.substring(5, 9); }
+                return result;
+            }
+
+            function initialisePhoneInputs() {
+                var inputs = document.querySelectorAll("[data-phone-input]");
+                for (var index = 0; index < inputs.length; index++) {
+                    (function (input) {
+                        function sanitise() {
+                            if (!input.value) {
+                                input.setCustomValidity("");
+                                return;
+                            }
+
+                            if (!input.required && /^\+?27\s*$/.test(input.value)) {
+                                input.value = "";
+                                input.setCustomValidity("");
+                                return;
+                            }
+                            input.value = formatSouthAfricanPhone(input.value);
+                            var digits = input.value.replace(/\D/g, "").substring(2);
+                            input.setCustomValidity(digits.length === 9 ? "" : "Enter nine cellphone digits after +27.");
+                        }
+
+                        input.addEventListener("keydown", function (event) {
+                            if (!isEditingKey(event) && event.key.length === 1 && !/\d/.test(event.key)) { event.preventDefault(); }
+                        });
+                        input.addEventListener("focus", function () {
+                            if (!input.value) { input.value = "+27 "; }
+                        });
+                        input.addEventListener("input", sanitise);
+                        input.addEventListener("blur", sanitise);
+                        sanitise();
+                    }(inputs[index]));
+                }
+            }
+
+            function initialisePasswordRequirements() {
+                var widgets = document.querySelectorAll("[data-password-requirements]");
+                for (var index = 0; index < widgets.length; index++) {
+                    (function (widget) {
+                        var input = document.getElementById(widget.getAttribute("data-password-requirements"));
+                        if (!input) { return; }
+
+                        var rules = {
+                            length: function (value) { return value.length >= 8; },
+                            lower: function (value) { return /\p{Ll}/u.test(value); },
+                            upper: function (value) { return /\p{Lu}/u.test(value); },
+                            number: function (value) { return /\p{Nd}/u.test(value); }
+                        };
+
+                        function update() {
+                            var value = input.value || "";
+                            var score = 0;
+                            for (var rule in rules) {
+                                if (!rules.hasOwnProperty(rule)) { continue; }
+                                var met = rules[rule](value);
+                                var item = widget.querySelector("[data-password-rule=" + rule + "]");
+                                if (item) { item.className = met ? "is-met" : ""; }
+                                if (met) { score++; }
+                            }
+
+                            var shouldShow = value.length > 0 && score < 4;
+                            widget.classList.toggle("is-visible", shouldShow);
+                            widget.setAttribute("aria-hidden", String(!shouldShow));
+                            input.setAttribute("data-password-policy-valid", String(score === 4));
+                        }
+
+                        input.addEventListener("input", update);
+                        update();
+                    }(widgets[index]));
+                }
+            }
+
+            function initialiseResendCooldowns() {
+                var buttons = document.querySelectorAll("[data-resend-cooldown]");
+                for (var index = 0; index < buttons.length; index++) {
+                    (function (button) {
+                        var storageKey = button.getAttribute("data-resend-storage-key");
+                        var serverUntil = parseInt(button.getAttribute("data-resend-until"), 10) || 0;
+                        var storedUntil = 0;
+                        try { storedUntil = parseInt(window.localStorage.getItem(storageKey), 10) || 0; } catch (ignore) { }
+                        var serverSeconds = button.getAttribute("data-resend-seconds");
+                        var until = serverSeconds !== null ? Date.now() + Math.max(0, parseInt(serverSeconds, 10) || 0) * 1000 : Math.max(serverUntil, storedUntil);
+                        var message = button.parentNode.querySelector("[data-resend-message]");
+
+                        function update() {
+                            var seconds = Math.max(0, Math.ceil((until - Date.now()) / 1000));
+                            if (seconds === 0) {
+                                button.disabled = false;
+                                if (message) { message.textContent = "You can request a new code now."; }
+                                try { window.localStorage.removeItem(storageKey); } catch (ignore) { }
+                                return;
+                            }
+
+                            button.disabled = true;
+                            var minutes = Math.floor(seconds / 60);
+                            var remainder = String(seconds % 60);
+                            if (remainder.length < 2) { remainder = "0" + remainder; }
+                            if (message) { message.textContent = "You can request a new code in " + minutes + ":" + remainder + "."; }
+                            try { window.localStorage.setItem(storageKey, String(until)); } catch (ignore) { }
+                            window.setTimeout(update, 250);
+                        }
+
+                        update();
+                    }(buttons[index]));
+                }
+            }
+
+            function initialiseFormLoading() {
+                var overlay = document.getElementById("FormLoadingState");
+                if (!overlay) { return; }
+
+                var loadingButton = null;
+
+                function hideLoading(form) {
+                    overlay.classList.remove("is-visible");
+                    overlay.setAttribute("aria-hidden", "true");
+                    if (loadingButton) {
+                        loadingButton.removeAttribute("aria-busy");
+                        loadingButton.disabled = false;
+                    }
+                    if (form) { form.removeAttribute("data-submitting"); }
+                }
+
+                function canSubmit(form, event) {
+                    if (event.defaultPrevented) { return false; }
+                    if (typeof Page_IsValid !== "undefined" && !Page_IsValid) { return false; }
+                    if (window.ClinicFormValidation) return window.ClinicFormValidation.isValid(form, event.submitter || loadingButton);
+                    return typeof form.checkValidity !== "function" || form.checkValidity();
+                }
+
+                var buttons = document.querySelectorAll("[data-form-loading]");
+                for (var index = 0; index < buttons.length; index++) {
+                    buttons[index].addEventListener("click", function (event) {
+                        if (this.disabled || this.getAttribute("aria-busy") === "true") {
+                            event.preventDefault();
+                            return;
+                        }
+                        loadingButton = this;
+                    });
+                }
+
+                var forms = document.querySelectorAll("form");
+                for (var formIndex = 0; formIndex < forms.length; formIndex++) {
+                    forms[formIndex].addEventListener("invalid", function () {
+                        hideLoading(this);
+                    }, true);
+                    forms[formIndex].addEventListener("submit", function (event) {
+                        var submitter = event.submitter || loadingButton || this.querySelector("[data-form-loading]");
+                        if (!submitter || !this.contains(submitter)) { return; }
+
+                        // Web Forms' own validator remains authoritative. This
+                        // listener never cancels a valid postback.
+                        if (!canSubmit(this, event)) {
+                            hideLoading(this);
+                            return;
+                        }
+
+                        if (this.getAttribute("data-submitting") === "true") {
+                            event.preventDefault();
+                            return;
+                        }
+
+                        loadingButton = submitter;
+                        this.setAttribute("data-submitting", "true");
+                        overlay.classList.add("is-visible");
+                        overlay.setAttribute("aria-hidden", "false");
+                        loadingButton.setAttribute("aria-busy", "true");
+                        // Keep the successful submitter enabled until the browser
+                        // serialises its name/value; Web Forms uses it to choose
+                        // the server Click handler. The overlay and submitting
+                        // flag already block duplicate submissions.
+
+                        // An inline Web Forms validator can run after this
+                        // listener in some browsers. Clear the overlay when it
+                        // rejects the postback instead of trapping the page.
+                        window.setTimeout((function (form, submitEvent) {
+                            return function () {
+                                if (submitEvent.defaultPrevented
+                                    || (typeof Page_IsValid !== "undefined" && !Page_IsValid)) {
+                                    hideLoading(form);
+                                }
+                            };
+                        }(this, event)), 0);
+                    });
+                }
+
+                window.addEventListener("pageshow", function () {
+                    hideLoading(null);
+                });
+            }
+
+            function initialiseFormExperience() {
+                initialisePasswordToggles();
+                initialiseDigitsOnlyInputs();
+                initialisePhoneInputs();
+                initialisePasswordRequirements();
+                initialiseResendCooldowns();
+                initialiseFormLoading();
+            }
+
+            if (document.readyState === "loading") {
+                document.addEventListener("DOMContentLoaded", initialiseFormExperience);
+            } else {
+                initialiseFormExperience();
+            }
+        }());
+    </script>
+</body>
+</html>
+
+

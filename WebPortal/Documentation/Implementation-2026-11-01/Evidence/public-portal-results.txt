@@ -1,0 +1,17 @@
+PASS catalogue reads canonical ServiceId
+PASS catalogue preserves department and duration
+PASS inactive services excluded
+PASS canonical services returned without fallback
+PASS contact identity returned
+PASS contact text round trips as parameters
+PASS contact avoids identity and network collection
+PASS public contact validator rejects invalid email
+PASS hospital admin sees stored request summary
+PASS request summary omits reason and decision note
+PASS Patient denied request summaries
+PASS Doctor denied request summaries
+PASS Receptionist denied request summaries
+PASS SystemAdmin denied request summaries
+PASS patient directory remains shared-view compatible
+PASS staff directory remains shared-view compatible
+RESULT 16 passed; 0 failed

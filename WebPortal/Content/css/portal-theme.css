@@ -1,0 +1,296 @@
+﻿/* Reservoir Hills Clinic patient portal — shared M2 interface layer. */
+
+:root {
+    --portal-primary: #009EFF;
+    --portal-primary-deep: #0384F5;
+    --portal-sky: #81C5FD;
+    --portal-canvas: #F7FBFE;
+    --portal-white: #FFFEFF;
+    --portal-ink: #232225;
+    --portal-muted: #6B7280;
+    --portal-border: #E9E8EB;
+    --portal-success: #168B4C;
+    --portal-warning: #B86F08;
+    --portal-danger: #B23A3A;
+    --portal-radius: 12px;
+    --portal-shadow: none;
+}
+
+body.clinic-portal {
+    min-width: 20rem;
+    background: var(--portal-canvas);
+    color: var(--portal-ink);
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+body.clinic-portal h1,
+body.clinic-portal h2,
+body.clinic-portal h3,
+body.clinic-portal h4,
+body.clinic-portal h5,
+body.clinic-portal h6 {
+    color: var(--portal-ink);
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    font-weight: 700;
+}
+
+body.clinic-portal a { color: var(--portal-primary-deep); }
+body.clinic-portal .body-content { min-height: calc(100vh - 7.5rem); max-width: 74rem; padding-top: clamp(1.75rem, 4vw, 3rem); padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+
+body.clinic-portal .navbar {
+    min-height: 4.75rem;
+    border-bottom: 1px solid var(--portal-border);
+    background: rgba(255, 254, 255, .97) !important;
+    box-shadow: 0 2px 12px rgba(35, 34, 37, .035);
+}
+
+body.clinic-portal .navbar-brand { color: var(--portal-ink) !important; font-family: "Poppins", "Segoe UI", sans-serif; font-size: 1rem; }
+body.clinic-portal .nav-link { color: rgba(35, 34, 37, .78) !important; font-weight: 600; }
+body.clinic-portal .nav-link:hover { color: var(--portal-primary-deep) !important; transform: none; }
+body.clinic-portal .nav-cta,
+body.clinic-portal .btn-primary {
+    border: 1px solid var(--portal-primary-deep);
+    border-radius: 8px;
+    background: var(--portal-primary-deep) !important;
+    box-shadow: 0 5px 14px rgba(3, 132, 245, .18);
+    color: var(--portal-white) !important;
+    font-weight: 700;
+}
+body.clinic-portal .nav-cta:hover,
+body.clinic-portal .btn-primary:hover { background: var(--portal-primary) !important; box-shadow: 0 7px 18px rgba(3, 132, 245, .23); }
+body.clinic-portal .btn-secondary { border: 1px solid rgba(3, 132, 245, .5); border-radius: 8px; background: var(--portal-white); color: var(--portal-primary-deep); font-weight: 700; }
+body.clinic-portal .btn-secondary:hover { border-color: var(--portal-primary-deep); background: rgba(129, 197, 253, .18); color: var(--portal-ink); }
+
+body.clinic-portal .card { border: 1px solid var(--portal-border); border-radius: var(--portal-radius); background: var(--portal-white); box-shadow: none; }
+body.clinic-portal .card:hover { transform: none; box-shadow: var(--portal-shadow); }
+body.clinic-portal .card-header { border-bottom: 1px solid var(--portal-border); background: rgba(129, 197, 253, .16); color: var(--portal-ink); font-family: "Poppins", "Segoe UI", sans-serif; }
+body.clinic-portal .form-control,
+body.clinic-portal .form-select,
+body.clinic-portal input[type="text"],
+body.clinic-portal input[type="email"],
+body.clinic-portal input[type="password"],
+body.clinic-portal input[type="number"],
+body.clinic-portal textarea,
+body.clinic-portal select { min-height: 2.85rem; border-color: var(--portal-border); border-radius: 8px; background: var(--portal-white); color: var(--portal-ink); }
+body.clinic-portal .form-control:focus,
+body.clinic-portal .form-select:focus,
+body.clinic-portal input:focus,
+body.clinic-portal textarea:focus,
+body.clinic-portal select:focus { border-color: var(--portal-primary); box-shadow: 0 0 0 .22rem rgba(129, 197, 253, .35); }
+body.clinic-portal label { color: var(--portal-ink); font-weight: 700; }
+body.clinic-portal .field-validation-error { color: var(--portal-danger); font-weight: 600; }
+
+body.clinic-portal .login-container,
+body.clinic-portal .registration-container {
+    display: grid;
+    grid-template-columns: minmax(18rem, .9fr) minmax(0, 1.1fr);
+    max-width: 70rem;
+    min-height: min(44rem, calc(100vh - 8rem));
+    margin-right: auto;
+    margin-left: auto;
+    align-items: start;
+    gap: clamp(1.5rem, 4vw, 3.5rem);
+    padding: clamp(1rem, 3vw, 2rem) 0;
+}
+
+body.clinic-portal .login-container::before,
+body.clinic-portal .registration-container::before {
+    position: sticky;
+    top: 1.5rem;
+    display: flex;
+    align-items: flex-end;
+    min-height: 32rem;
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    border-radius: 8px;
+    background: linear-gradient(180deg, rgba(35, 34, 37, .05), rgba(3, 132, 245, .82)), url("../images/clinic-team.jpg") center / cover;
+    color: var(--portal-white);
+    content: "Reservoir Hills Clinic\A Secure access to your care, appointments and clinic information.";
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    font-size: clamp(1.3rem, 2.4vw, 2rem);
+    font-weight: 700;
+    line-height: 1.25;
+    white-space: pre-line;
+}
+
+body.clinic-portal .login-card,
+body.clinic-portal .registration-card {
+    width: 100%;
+    max-width: 39rem;
+    margin: 0;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    border: 1px solid var(--portal-border);
+    border-radius: 8px;
+    background: var(--portal-white);
+    box-shadow: none;
+    animation: auth-form-enter .32s ease-out both;
+}
+
+
+body.clinic-portal .login-header,
+body.clinic-portal .registration-header { margin-bottom: 1.75rem; text-align: left; }
+body.clinic-portal .login-icon,
+body.clinic-portal .registration-icon { justify-content: flex-start; margin-bottom: .65rem; }
+body.clinic-portal .login-header h1,
+body.clinic-portal .registration-header h1 { margin-bottom: .45rem; font-size: clamp(1.6rem, 3vw, 2rem); letter-spacing: -.035em; }
+body.clinic-portal .login-header p,
+body.clinic-portal .registration-header p,
+body.clinic-portal .register-text,
+body.clinic-portal .login-text { color: var(--portal-muted); }
+body.clinic-portal .login-header p,
+body.clinic-portal .registration-header p { margin-bottom: 0; }
+
+body.clinic-portal .registration-section { margin: 0; padding: 0; border: 0; }
+body.clinic-portal .registration-section legend { display: none; }
+body.clinic-portal .login-icon svg *,
+body.clinic-portal .registration-icon svg * { stroke: var(--portal-primary-deep); }
+body.clinic-portal .login-card .form-group,
+body.clinic-portal .registration-card .mb-3,
+body.clinic-portal .registration-card .mb-4 { margin-bottom: 1.15rem !important; }
+body.clinic-portal .login-card .form-control,
+body.clinic-portal .registration-card .form-control { height: 3rem; transition: border-color .18s ease, box-shadow .18s ease; }
+body.clinic-portal .login-button,
+body.clinic-portal .registration-button { min-height: 3rem; margin-top: .35rem; transition: background-color .18s ease, border-color .18s ease, transform .18s ease; }
+body.clinic-portal .login-button:hover,
+body.clinic-portal .registration-button:hover { transform: translateY(-1px); }
+body.clinic-portal .resend-button { width: 100%; min-height: 3rem; margin-top: .75rem; }
+body.clinic-portal .validation-summary { margin-bottom: 1rem; }
+body.clinic-portal .password-control { position: relative; }
+body.clinic-portal .password-control .form-control { padding-right: 3.25rem; }
+body.clinic-portal .password-toggle {
+    position: absolute;
+    top: 50%;
+    right: .45rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.25rem;
+    padding: .25rem;
+    border: 0;
+    border-radius: 4px;
+    transform: translateY(-50%);
+    background: transparent;
+    color: var(--portal-primary-deep);
+}
+body.clinic-portal .password-toggle-icon { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+body.clinic-portal .password-eye-open { display: none; }
+body.clinic-portal .password-eye-closed { display: inline; }
+body.clinic-portal .password-toggle.is-visible .password-eye-open { display: inline; }
+body.clinic-portal .password-toggle.is-visible .password-eye-closed { display: none; }
+body.clinic-portal input::-ms-reveal,
+body.clinic-portal input::-ms-clear { display: none; }
+body.clinic-portal .password-toggle:hover { background: rgba(129, 197, 253, .2); }
+body.clinic-portal .password-toggle:focus-visible { outline: 2px solid var(--portal-primary); outline-offset: 1px; }
+body.clinic-portal .otp-code { letter-spacing: .32em; font-weight: 700; text-align: center; }
+
+@keyframes auth-form-enter {
+    from { opacity: 0; transform: translateY(.45rem); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+body.clinic-portal .dashboard-label { color: var(--portal-primary-deep); font-weight: 800; letter-spacing: .09em; }
+body.clinic-portal .dashboard-header { margin-bottom: 2rem; }
+body.clinic-portal .portal-welcome { padding: clamp(1.4rem, 3vw, 2rem); border: 1px solid rgba(3, 132, 245, .18); border-radius: 16px; background: linear-gradient(115deg, rgba(129, 197, 253, .23), rgba(255, 254, 255, .92)); }
+body.clinic-portal .portal-welcome .btn { flex: 0 0 auto; }
+body.clinic-portal .dashboard-header h1,
+body.clinic-portal .page-heading h1 { letter-spacing: -.04em; }
+body.clinic-portal .dashboard-card { padding: 1.5rem; }
+body.clinic-portal .dashboard-number { color: var(--portal-primary-deep); }
+body.clinic-portal .status-badge { background: rgba(129, 197, 253, .25); color: var(--portal-primary-deep); }
+body.clinic-portal .appointment-card { border-top: 3px solid var(--portal-primary); }
+body.clinic-portal .table { border: 1px solid var(--portal-border); border-radius: 10px; box-shadow: none; }
+body.clinic-portal .table thead { background: rgba(129, 197, 253, .17); color: var(--portal-ink); }
+
+body.clinic-portal footer { margin-top: 0; padding: 1.3rem 0; border-top: 1px solid var(--portal-border); background: var(--portal-white); color: var(--portal-muted); }
+body.clinic-portal footer a { color: var(--portal-primary-deep); }
+
+@media (max-width: 575.98px) {
+    body.clinic-portal .body-content { padding-right: .85rem; padding-left: .85rem; }
+    body.clinic-portal .login-card,
+    body.clinic-portal .registration-card { padding: 1.5rem; }
+}
+
+@media (max-width: 767.98px) {
+    body.clinic-portal .login-container,
+    body.clinic-portal .registration-container { display: block; min-height: auto; padding-top: 1rem; }
+    body.clinic-portal .login-container::before,
+    body.clinic-portal .registration-container::before { display: none; }
+    body.clinic-portal .login-card,
+    body.clinic-portal .registration-card { max-width: 34rem; margin-right: auto; margin-left: auto; }
+    body.clinic-portal .portal-welcome { align-items: flex-start; flex-direction: column; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.clinic-portal *,
+    body.clinic-portal *::before,
+    body.clinic-portal *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+/* Shared responsive portal surfaces. */
+.portal-section { max-width: 1180px; margin: 2.5rem auto 4rem; padding: clamp(1rem, 3vw, 2.25rem); background: #fff; border: 1px solid #e4edf4; border-radius: 12px; }
+.portal-section h1 { color: #16324F; font-size: clamp(1.7rem,3vw,2.4rem); margin: 1rem 0; }
+.portal-section h2 { color: #16324F; font-size: 1.35rem; margin: 2rem 0 1rem; }
+.portal-form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.25rem; margin: 1.25rem 0; }
+.portal-section label { display: block; font-weight: 600; margin-bottom: .45rem; }
+.portal-section input[type=checkbox]+label { display: inline; }
+.portal-filters,.portal-actions { display: flex; align-items: end; gap: .8rem; flex-wrap: wrap; margin: 1.25rem 0; }
+.portal-filters>div { flex: 1 1 180px; }
+.portal-stats { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; margin: 2rem 0; }
+.portal-stats>div { padding: 1.25rem; background: #EAF6FF; border-radius: 8px; }
+.portal-stats strong { display: block; font-size: 2rem; color: #16324F; }
+.portal-stats span { display: block; margin-top: .4rem; }
+.portal-role { color: #0864C9; font-weight: 600; }
+.portal-section .table { min-width: 540px; }
+.portal-section .btn { margin: .25rem 0; }
+@media(max-width: 700px) { .portal-form-grid { grid-template-columns: 1fr; } .portal-stats { grid-template-columns: repeat(2,minmax(0,1fr)); } .portal-section { margin: 1rem 0 2rem; } .portal-actions a { flex: 1 1 180px; } }
+
+/* Account branding is a real home link, aligned to the top-left corner. */
+body.clinic-portal .auth-brandbar { display: flex; justify-content: flex-start; padding: 1rem clamp(1rem, 3vw, 2.5rem) 0; }
+body.clinic-portal .auth-home-logo { display: inline-flex; align-items: center; border-radius: 4px; }
+body.clinic-portal .auth-home-logo img { display: block; width: 10.5rem; max-width: 45vw; height: auto; }
+body.clinic-portal .auth-home-logo:focus-visible { outline: 2px solid var(--portal-primary); outline-offset: 5px; }
+body.clinic-portal .account-feedback { margin: 0 0 1rem; padding: 0; border: 0; outline: none; background: transparent; box-shadow: none; border-radius: 0; font-size: .875rem; line-height: 1.4; }
+body.clinic-portal .account-error { color: var(--portal-danger); white-space: nowrap; }
+body.clinic-portal .account-success { color: #176c3a; }
+
+/* Keep password recovery above its field and account actions in a clear vertical order. */
+body.clinic-portal .auth-field-header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .45rem; }
+body.clinic-portal .auth-field-header label { margin-bottom: 0; }
+body.clinic-portal .auth-field-header a { margin-left: auto; font-size: .875rem; white-space: nowrap; }
+body.clinic-portal .auth-action-divider { margin: .85rem 0; text-align: center; color: var(--portal-muted); }
+
+/* Existing feedback surfaces use the same plain error text as Account. */
+.form-feedback.feedback-error, .form-feedback.auth-feedback-error { border:0; outline:0; box-shadow:none; background:transparent; padding:0; }
+
+/* Numbered cards are keyboard-accessible links with the same card geometry. */
+.portal-stats > .portal-stat-link { display:block; padding:1.25rem; background:#EAF6FF; border-radius:8px; text-decoration:none; color:inherit; transition:background .15s,transform .15s; }
+.portal-stat-link:hover { background:#dcefff; transform:translateY(-2px); }
+.portal-stat-link:focus-visible { outline:3px solid #0088ff; outline-offset:3px; }
+.portal-stats .stat-action { margin-top:.8rem; color:#006fc2; font-size:.85rem; }
+.account-subnav { display:flex; gap:1.5rem; margin:1rem 0; }
+
+.account-page { max-width:1120px; margin:2rem auto 3rem; padding:0 1rem; }
+.account-page-header { display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:1.5rem; }
+.account-page-header h1 { margin:.6rem 0; font-size:2rem; }
+.account-page-header p,.account-muted { color:#526779; }
+.account-grid { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:1.4rem; align-items:start; }
+.account-card { background:#fff; border:1px solid #e3ebf1; border-radius:12px; padding:1.5rem; margin-bottom:1.3rem; }
+.account-card h2 { font-size:1.25rem; margin:0 0 1.1rem; }
+.account-card h3 { font-size:1.05rem; margin:1.3rem 0 .5rem; }
+.account-name { font-size:1.3rem; font-weight:600; margin-bottom:.4rem; }
+.account-identity { margin:1rem 0; }
+.account-identity dt,.account-contact > span { color:#526779; font-size:.85rem; }
+.account-identity dd { margin:.2rem 0 0; }
+.account-contact { margin-bottom:1rem; overflow-wrap:anywhere; }
+.account-contact > span,.account-contact strong,.account-contact small { display:block; }
+.account-contact small { margin-top:.2rem; color:#526779; }
+.account-actions { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:.8rem; }
+.account-optional { color:#526779; font-weight:400; font-size:.8rem; margin-left:.4rem; }
+.account-workspace .btn { margin:.2rem .3rem .2rem 0; }
+.account-advanced { margin-top:1.5rem; }
+.account-advanced > summary { color:#526779; cursor:pointer; font-size:.9rem; padding:.6rem 0; }
+.account-advanced .account-card { max-width:620px; margin-top:.7rem; }
+.account-address-options { margin:1rem 0 1.4rem; }
+.account-address-options > summary { cursor:pointer; margin-bottom:.8rem; }
+@media(max-width:760px) { .account-grid { grid-template-columns:1fr; } .account-page-header { align-items:flex-start; } .account-card { padding:1.1rem; } }

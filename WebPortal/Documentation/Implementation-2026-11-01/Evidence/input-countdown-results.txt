@@ -1,0 +1,14 @@
+PASS OTP blocks typed letters
+PASS OTP permits typed digits
+PASS OTP permits deletion
+PASS OTP sanitises pasted text to six digits
+PASS OTP truncates overlength input
+PASS OTP rejects incomplete code
+PASS ID sanitises pasted letters
+PASS resend initially disabled
+PASS resend shows 1:00
+PASS resend counts down to 0:59
+PASS resend enabled at deadline
+PASS name strips numbers
+PASS name preserves letters apostrophes and hyphens
+RESULT 13 passed; 0 failed

@@ -1,0 +1,2 @@
+Stopped matching test IIS Express process.
+Removed and verified absence of the exact owned synthetic database. Clinic database untouched.

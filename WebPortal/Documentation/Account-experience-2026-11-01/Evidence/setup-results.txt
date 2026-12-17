@@ -1,0 +1,1 @@
+Synthetic Account test site prepared on localhost:51009. No clinic connection was used.

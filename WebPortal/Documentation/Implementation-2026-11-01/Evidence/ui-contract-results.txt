@@ -1,0 +1,12 @@
+PASS / displays approved clinic hours
+PASS /Contact displays approved clinic hours
+PASS /Services displays approved clinic hours
+PASS old daily 20:00 hours removed
+PASS password card retains minimum requirements
+PASS logo remains linked to home at top left
+PASS reset link and sign-in action order preserved
+PASS sign-in copy omits implementation terminology
+PASS public contact uses common name input controls
+PASS error page renders a specific recorded-state message
+RESULT 10 passed; 0 failed
+This file transcribes the completed rendered-response and source checks from this implementation tool run.

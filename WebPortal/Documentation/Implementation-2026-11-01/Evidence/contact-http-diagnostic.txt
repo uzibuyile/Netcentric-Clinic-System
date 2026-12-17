@@ -1,0 +1,5 @@
+PASS contact invalid email gets specific error
+FAIL contact server rejects numeric name
+FAIL contact successful post redirects to receipt
+PASS public name entry uses common input controls
+RESULT 2 passed; 2 failed

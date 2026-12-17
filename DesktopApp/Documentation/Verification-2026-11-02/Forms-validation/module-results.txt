@@ -1,0 +1,240 @@
+PASS Staff 580: bounded form
+PASS Staff 580: no horizontal scrolling
+PASS Staff 580: bounded actions
+PASS Staff 780: bounded form
+PASS Staff 780: no horizontal scrolling
+PASS Staff 780: bounded actions
+PASS Staff 1920: bounded form
+PASS Staff 1920: no horizontal scrolling
+PASS Staff 1920: bounded actions
+PASS Staff: specific validation before save
+PASS modal opened and closed cleanly
+PASS Patients 580: bounded form
+PASS Patients 580: no horizontal scrolling
+PASS Patients 580: bounded actions
+PASS Patients 780: bounded form
+PASS Patients 780: no horizontal scrolling
+PASS Patients 780: bounded actions
+PASS Patients 1920: bounded form
+PASS Patients 1920: no horizontal scrolling
+PASS Patients 1920: bounded actions
+PASS Patients: specific validation before save
+PASS modal opened and closed cleanly
+PASS Appointments 580: bounded form
+PASS Appointments 580: no horizontal scrolling
+PASS Appointments 580: bounded actions
+PASS Appointments 780: bounded form
+PASS Appointments 780: no horizontal scrolling
+PASS Appointments 780: bounded actions
+PASS Appointments 1920: bounded form
+PASS Appointments 1920: no horizontal scrolling
+PASS Appointments 1920: bounded actions
+PASS Appointments: specific validation before save
+PASS modal opened and closed cleanly
+PASS Consultations 580: bounded form
+PASS Consultations 580: no horizontal scrolling
+PASS Consultations 580: bounded actions
+PASS Consultations 780: bounded form
+PASS Consultations 780: no horizontal scrolling
+PASS Consultations 780: bounded actions
+PASS Consultations 1920: bounded form
+PASS Consultations 1920: no horizontal scrolling
+PASS Consultations 1920: bounded actions
+PASS Consultations: specific validation before save
+PASS modal opened and closed cleanly
+PASS Prescriptions 580: bounded form
+PASS Prescriptions 580: no horizontal scrolling
+PASS Prescriptions 580: bounded actions
+PASS Prescriptions 780: bounded form
+PASS Prescriptions 780: no horizontal scrolling
+PASS Prescriptions 780: bounded actions
+PASS Prescriptions 1920: bounded form
+PASS Prescriptions 1920: no horizontal scrolling
+PASS Prescriptions 1920: bounded actions
+PASS Prescriptions: specific validation before save
+PASS modal opened and closed cleanly
+PASS Tasks 580: bounded form
+PASS Tasks 580: no horizontal scrolling
+PASS Tasks 580: bounded actions
+PASS Tasks 780: bounded form
+PASS Tasks 780: no horizontal scrolling
+PASS Tasks 780: bounded actions
+PASS Tasks 1920: bounded form
+PASS Tasks 1920: no horizontal scrolling
+PASS Tasks 1920: bounded actions
+PASS Tasks: specific validation before save
+PASS modal opened and closed cleanly
+PASS Addresses 580: bounded form
+PASS Addresses 580: no horizontal scrolling
+PASS Addresses 580: bounded actions
+PASS Addresses 780: bounded form
+PASS Addresses 780: no horizontal scrolling
+PASS Addresses 780: bounded actions
+PASS Addresses 1920: bounded form
+PASS Addresses 1920: no horizontal scrolling
+PASS Addresses 1920: bounded actions
+PASS Addresses: specific validation before save
+PASS modal opened and closed cleanly
+PASS Doctors: synthetic record available
+PASS Doctors 580: bounded form
+PASS Doctors 580: no horizontal scrolling
+PASS Doctors 580: bounded actions
+PASS Doctors 780: bounded form
+PASS Doctors 780: no horizontal scrolling
+PASS Doctors 780: bounded actions
+PASS Doctors 1920: bounded form
+PASS Doctors 1920: no horizontal scrolling
+PASS Doctors 1920: bounded actions
+PASS Doctors: specific field validation before save
+PASS modal opened and closed cleanly
+PASS Receptionists: synthetic record available
+PASS Receptionists 580: bounded form
+PASS Receptionists 580: no horizontal scrolling
+PASS Receptionists 580: bounded actions
+PASS Receptionists 780: bounded form
+PASS Receptionists 780: no horizontal scrolling
+PASS Receptionists 780: bounded actions
+PASS Receptionists 1920: bounded form
+PASS Receptionists 1920: no horizontal scrolling
+PASS Receptionists 1920: bounded actions
+PASS Receptionists: specific field validation before save
+PASS modal opened and closed cleanly
+PASS Administrators: synthetic record available
+PASS Administrators 580: bounded form
+PASS Administrators 580: no horizontal scrolling
+PASS Administrators 580: bounded actions
+PASS Administrators 780: bounded form
+PASS Administrators 780: no horizontal scrolling
+PASS Administrators 780: bounded actions
+PASS Administrators 1920: bounded form
+PASS Administrators 1920: no horizontal scrolling
+PASS Administrators 1920: bounded actions
+PASS Administrators: specific field validation before save
+PASS modal opened and closed cleanly
+PASS PatientFiles: synthetic record available
+PASS PatientFiles 580: bounded form
+PASS PatientFiles 580: no horizontal scrolling
+PASS PatientFiles 580: bounded actions
+PASS PatientFiles 780: bounded form
+PASS PatientFiles 780: no horizontal scrolling
+PASS PatientFiles 780: bounded actions
+PASS PatientFiles 1920: bounded form
+PASS PatientFiles 1920: no horizontal scrolling
+PASS PatientFiles 1920: bounded actions
+PASS modal opened and closed cleanly
+PASS My account 580: bounded form
+PASS My account 580: no horizontal scrolling
+PASS My account 580: bounded actions
+PASS My account 780: bounded form
+PASS My account 780: no horizontal scrolling
+PASS My account 780: bounded actions
+PASS My account 1920: bounded form
+PASS My account 1920: no horizontal scrolling
+PASS My account 1920: bounded actions
+PASS Personal details 580: bounded form
+PASS Personal details 580: no horizontal scrolling
+PASS Personal details 580: bounded actions
+PASS Personal details 780: bounded form
+PASS Personal details 780: no horizontal scrolling
+PASS Personal details 780: bounded actions
+PASS Personal details 1920: bounded form
+PASS Personal details 1920: no horizontal scrolling
+PASS Personal details 1920: bounded actions
+PASS Personal details: specific validation before account operation
+PASS modal opened and closed cleanly
+PASS Change password 580: bounded form
+PASS Change password 580: no horizontal scrolling
+PASS Change password 580: bounded actions
+PASS Change password 780: bounded form
+PASS Change password 780: no horizontal scrolling
+PASS Change password 780: bounded actions
+PASS Change password 1920: bounded form
+PASS Change password 1920: no horizontal scrolling
+PASS Change password 1920: bounded actions
+PASS Change password: specific validation before account operation
+PASS modal opened and closed cleanly
+PASS Change email address 580: bounded form
+PASS Change email address 580: no horizontal scrolling
+PASS Change email address 580: bounded actions
+PASS Change email address 780: bounded form
+PASS Change email address 780: no horizontal scrolling
+PASS Change email address 780: bounded actions
+PASS Change email address 1920: bounded form
+PASS Change email address 1920: no horizontal scrolling
+PASS Change email address 1920: bounded actions
+PASS Change email address: specific validation before account operation
+PASS modal opened and closed cleanly
+PASS Disable account 580: bounded form
+PASS Disable account 580: no horizontal scrolling
+PASS Disable account 580: bounded actions
+PASS Disable account 780: bounded form
+PASS Disable account 780: no horizontal scrolling
+PASS Disable account 780: bounded actions
+PASS Disable account 1920: bounded form
+PASS Disable account 1920: no horizontal scrolling
+PASS Disable account 1920: bounded actions
+PASS disable login requires password before backend
+PASS modal opened and closed cleanly
+PASS modal opened and closed cleanly
+PASS Verify email change 580: bounded form
+PASS Verify email change 580: no horizontal scrolling
+PASS Verify email change 580: bounded actions
+PASS Verify email change 780: bounded form
+PASS Verify email change 780: no horizontal scrolling
+PASS Verify email change 780: bounded actions
+PASS Verify email change 1920: bounded form
+PASS Verify email change 1920: no horizontal scrolling
+PASS Verify email change 1920: bounded actions
+PASS email change OTP validates before backend
+PASS email change resend countdown retained
+PASS modal opened and closed cleanly
+PASS Staff 1100: compact header actions
+PASS Staff 1100: toolbar fits after wrapping
+PASS Staff 1320: compact header actions
+PASS Staff 1320: toolbar fits after wrapping
+PASS Staff 1920: compact header actions
+PASS Staff 1920: toolbar fits after wrapping
+PASS Reports 1100: compact header actions
+PASS Reports 1100: toolbar fits after wrapping
+PASS Reports 1320: compact header actions
+PASS Reports 1320: toolbar fits after wrapping
+PASS Reports 1920: compact header actions
+PASS Reports 1920: toolbar fits after wrapping
+PASS report range validation shown inline
+PASS history 800: bounded Close action
+PASS history 800: readable history grids
+PASS history 1100: bounded Close action
+PASS history 1100: readable history grids
+PASS history 1920: bounded Close action
+PASS history 1920: readable history grids
+PASS modal opened and closed cleanly
+PASS Confirmation 580: bounded form
+PASS Confirmation 580: no horizontal scrolling
+PASS Confirmation 580: bounded actions
+PASS Confirmation 780: bounded form
+PASS Confirmation 780: no horizontal scrolling
+PASS Confirmation 780: bounded actions
+PASS Confirmation 1920: bounded form
+PASS Confirmation 1920: no horizontal scrolling
+PASS Confirmation 1920: bounded actions
+PASS confirmation required inline
+PASS modal opened and closed cleanly
+PASS Archive request 580: bounded form
+PASS Archive request 580: no horizontal scrolling
+PASS Archive request 580: bounded actions
+PASS Archive request 780: bounded form
+PASS Archive request 780: no horizontal scrolling
+PASS Archive request 780: bounded actions
+PASS Archive request 1920: bounded form
+PASS Archive request 1920: no horizontal scrolling
+PASS Archive request 1920: bounded actions
+PASS archive reason validated inline
+PASS modal opened and closed cleanly
+PASS blank sign-in email blocked before backend
+PASS blank sign-in password blocked before backend
+PASS sign-in worker failure returns specific message
+PASS sign-in usable after rejected credentials
+PASS recovery email validated before backend
+PASS activation OTP validated before backend
+PASS activation password requirements checked before backend
+RESULT 239 passed; synthetic LocalDB only; no email/provider calls.

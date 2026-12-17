@@ -1,0 +1,15 @@
+PASS queue uses canonical Notification
+PASS queue uses verified shared contact
+PASS repeat queue is idempotent
+PASS opt-out queued as Suppressed
+PASS changed preference suppresses pending notification
+PASS provider success is Submitted not Delivered
+PASS submitted message not sent twice
+PASS provider failure is retriable
+PASS future retry not claimed early
+PASS maintenance fails exhausted lease
+PASS stale worker cannot complete a newer attempt
+PASS unverified contact suppresses queued message
+PASS unverified contact does not receive new message
+PASS maintenance runs without old OTP tables
+RESULT 14 passed; 0 failed

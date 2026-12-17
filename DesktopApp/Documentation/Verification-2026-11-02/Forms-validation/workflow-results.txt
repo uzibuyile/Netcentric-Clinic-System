@@ -1,0 +1,297 @@
+PASS manual bootstrap SQL creates pending account without default password
+PASS synthetic staff accounts
+PASS email sign-in
+PASS unknown email specific rejection
+PASS hash cannot be used as password
+PASS failed password 0
+PASS failed password 1
+PASS failed password 2
+PASS failed password 3
+PASS failed password 4
+PASS common account lockout
+PASS administrative unlock resets failure window
+PASS password minimum requirements
+PASS phone OTP not supported
+PASS development code appears in flow only
+PASS OTP lifetime and cooldown
+PASS OTP resend cooldown
+PASS OTP requires digits
+PASS native staff activation
+PASS OTP replay rejected
+PASS expired OTP rejected
+PASS wrong OTP attempt 0
+PASS wrong OTP attempt 1
+PASS wrong OTP attempt 2
+PASS wrong OTP attempt 3
+PASS wrong OTP attempt 4
+PASS OTP blocked after five attempts
+PASS old password rejected after password change
+PASS new password signs in
+PASS password change invalidates old security stamp
+PASS old email retained until new email verified
+PASS old email removed after proof
+PASS new verified email signs in
+PASS stale own-profile update rejected
+PASS owner disable revokes session
+PASS disabled account cannot sign in
+PASS inactive staff cannot request OTP
+PASS staff status change invalidates access
+PASS ID gender and DOB recorded
+PASS patient race recorded
+PASS clinic registration creates file
+PASS clinic account requires activation
+PASS patient-only account denied desktop activation
+PASS phone-only patient saved without online account
+PASS at least one contact required
+PASS duplicate ID requires explicit person selection
+PASS stale Person revision rejected
+PASS explicit dual-profile person reuse
+PASS one account for two profiles
+PASS new doctor has full-day shift
+PASS self role change rejected
+PASS SystemAdmin query Staff / All
+PASS SystemAdmin query Staff / Active
+PASS SystemAdmin query Staff / Inactive
+PASS SystemAdmin query Staff / Suspended
+PASS SystemAdmin query Staff / Pending activation
+PASS SystemAdmin query Staff / Disabled sign-in
+PASS SystemAdmin query Administrators / All
+PASS SystemAdmin query Administrators / Active
+PASS SystemAdmin query Administrators / Inactive
+PASS SystemAdmin query Administrators / Suspended
+PASS SystemAdmin query Administrators / Pending activation
+PASS SystemAdmin query Administrators / Disabled sign-in
+PASS SystemAdmin cannot read Doctors
+PASS SystemAdmin cannot read Receptionists
+PASS SystemAdmin cannot read Addresses
+PASS SystemAdmin cannot read Patients
+PASS SystemAdmin cannot read PatientFiles
+PASS SystemAdmin cannot read Appointments
+PASS SystemAdmin cannot read Consultations
+PASS SystemAdmin cannot read Prescriptions
+PASS SystemAdmin cannot read Requests
+PASS SystemAdmin cannot read Tasks
+PASS SystemAdmin cannot read History
+PASS HospitalAdmin query Staff / All
+PASS HospitalAdmin query Staff / Active
+PASS HospitalAdmin query Staff / Inactive
+PASS HospitalAdmin query Staff / Suspended
+PASS HospitalAdmin query Staff / Pending activation
+PASS HospitalAdmin query Staff / Disabled sign-in
+PASS HospitalAdmin cannot read Administrators
+PASS HospitalAdmin query Doctors / All
+PASS HospitalAdmin query Doctors / Available
+PASS HospitalAdmin query Doctors / Unavailable
+PASS HospitalAdmin query Doctors / OnLeave
+PASS HospitalAdmin query Receptionists / All
+PASS HospitalAdmin query Receptionists / Active
+PASS HospitalAdmin query Receptionists / Inactive
+PASS HospitalAdmin query Receptionists / Suspended
+PASS HospitalAdmin query Receptionists / Pending activation
+PASS HospitalAdmin query Receptionists / Disabled sign-in
+PASS HospitalAdmin query Addresses / All
+PASS HospitalAdmin query Patients / All
+PASS HospitalAdmin query Patients / Active
+PASS HospitalAdmin query Patients / Inactive
+PASS HospitalAdmin query Patients / PendingDeletion
+PASS HospitalAdmin cannot read PatientFiles
+PASS HospitalAdmin query Appointments / All
+PASS HospitalAdmin query Appointments / Today
+PASS HospitalAdmin query Appointments / Upcoming
+PASS HospitalAdmin query Appointments / Booked
+PASS HospitalAdmin query Appointments / CheckedIn
+PASS HospitalAdmin query Appointments / InProgress
+PASS HospitalAdmin query Appointments / Completed
+PASS HospitalAdmin query Appointments / Missed
+PASS HospitalAdmin query Appointments / Cancelled
+PASS HospitalAdmin query Appointments / Website
+PASS HospitalAdmin cannot read Consultations
+PASS HospitalAdmin cannot read Prescriptions
+PASS HospitalAdmin query Requests / All
+PASS HospitalAdmin query Requests / Pending
+PASS HospitalAdmin query Requests / Approved
+PASS HospitalAdmin query Requests / Rejected
+PASS HospitalAdmin query Tasks / All
+PASS HospitalAdmin query Tasks / Open
+PASS HospitalAdmin query Tasks / Pending
+PASS HospitalAdmin query Tasks / InProgress
+PASS HospitalAdmin query Tasks / Completed
+PASS HospitalAdmin query Tasks / Cancelled
+PASS HospitalAdmin cannot read History
+PASS Receptionist cannot read Staff
+PASS Receptionist cannot read Administrators
+PASS Receptionist query Doctors / All
+PASS Receptionist query Doctors / Available
+PASS Receptionist query Doctors / Unavailable
+PASS Receptionist query Doctors / OnLeave
+PASS Receptionist cannot read Receptionists
+PASS Receptionist query Addresses / All
+PASS Receptionist query Patients / All
+PASS Receptionist query Patients / Active
+PASS Receptionist query Patients / Inactive
+PASS Receptionist query Patients / PendingDeletion
+PASS Receptionist query PatientFiles / All
+PASS Receptionist query Appointments / All
+PASS Receptionist query Appointments / Today
+PASS Receptionist query Appointments / Upcoming
+PASS Receptionist query Appointments / Booked
+PASS Receptionist query Appointments / CheckedIn
+PASS Receptionist query Appointments / InProgress
+PASS Receptionist query Appointments / Completed
+PASS Receptionist query Appointments / Missed
+PASS Receptionist query Appointments / Cancelled
+PASS Receptionist query Appointments / Website
+PASS Receptionist cannot read Consultations
+PASS Receptionist cannot read Prescriptions
+PASS Receptionist query Requests / All
+PASS Receptionist query Requests / Pending
+PASS Receptionist query Requests / Approved
+PASS Receptionist query Requests / Rejected
+PASS Receptionist query Tasks / All
+PASS Receptionist query Tasks / Open
+PASS Receptionist query Tasks / Pending
+PASS Receptionist query Tasks / InProgress
+PASS Receptionist query Tasks / Completed
+PASS Receptionist query Tasks / Cancelled
+PASS Receptionist query History / All
+PASS Receptionist query History / Active
+PASS Receptionist query History / Inactive
+PASS Receptionist query History / PendingDeletion
+PASS Doctor cannot read Staff
+PASS Doctor cannot read Administrators
+PASS Doctor query Doctors / All
+PASS Doctor query Doctors / Available
+PASS Doctor query Doctors / Unavailable
+PASS Doctor query Doctors / OnLeave
+PASS Doctor cannot read Receptionists
+PASS Doctor cannot read Addresses
+PASS Doctor query Patients / All
+PASS Doctor query Patients / Active
+PASS Doctor query Patients / Inactive
+PASS Doctor query Patients / PendingDeletion
+PASS Doctor query PatientFiles / All
+PASS Doctor query Appointments / All
+PASS Doctor query Appointments / Today
+PASS Doctor query Appointments / Upcoming
+PASS Doctor query Appointments / Booked
+PASS Doctor query Appointments / CheckedIn
+PASS Doctor query Appointments / InProgress
+PASS Doctor query Appointments / Completed
+PASS Doctor query Appointments / Missed
+PASS Doctor query Appointments / Cancelled
+PASS Doctor query Appointments / Website
+PASS Doctor query Consultations / All
+PASS Doctor query Prescriptions / All
+PASS Doctor cannot read Requests
+PASS Doctor query Tasks / All
+PASS Doctor query Tasks / Open
+PASS Doctor query Tasks / Pending
+PASS Doctor query Tasks / InProgress
+PASS Doctor query Tasks / Completed
+PASS Doctor query Tasks / Cancelled
+PASS Doctor query History / All
+PASS Doctor query History / Active
+PASS Doctor query History / Inactive
+PASS Doctor query History / PendingDeletion
+PASS forged role rejected by database guard
+PASS booking request idempotency
+PASS one booking email per request
+PASS patient overlap across doctors rejected
+PASS booked appointment grants assigned history
+PASS unassigned doctor denied history
+PASS stale appointment revision rejected
+PASS early check-in denied
+PASS other doctor cannot check in
+PASS CheckedIn assignment retains history access
+PASS InProgress assignment retains history access
+PASS consultation atomically completes appointment
+PASS prescription parent and author matched
+PASS assigned doctor reads other doctor's full notes
+PASS assigned doctor reads other doctor's prescriptions
+PASS cross-doctor history does not grant editing scope
+PASS reception history excludes clinical notes
+PASS cancelled-only assignment revokes history
+PASS availability excludes 60-minute overlap
+PASS hospital administrator cannot cancel through receptionist path
+PASS notification worker fake transport exercised
+PASS provider acceptance stored as Submitted
+PASS adding patient profile preserves staff sign-in
+PASS same person cannot overlap doctor and patient schedules
+PASS patient archive does not disable staff profile
+PASS System Administrators excluded from task assignment
+PASS task staff picker excludes System Administrators
+PASS assignee cannot edit task details
+PASS stale task rejected
+PASS completed task archive and restore
+PASS linked address explicit confirmation required
+PASS linked address cannot be archived
+PASS doctor updates own availability
+PASS doctor cannot edit own specialisation
+PASS hospital receptionist shift editing
+PASS rejected archive restores previous status
+PASS approved patient archive
+PASS approval cancels open bookings
+PASS patient restoration retains records
+PASS clinical records retained
+PASS report Appointments
+PASS report Frequent patients (10+ visits)
+PASS report Bookings by channel
+PASS report Receptionist productivity
+PASS report Doctor productivity
+PASS report Pending patient actions
+PASS doctor denied administrative reports
+PASS interactive card count matches SystemAdmin All
+PASS interactive card count matches SystemAdmin Active
+PASS interactive card count matches SystemAdmin Pending activation
+PASS interactive card count matches SystemAdmin Disabled sign-in
+PASS interactive card count matches HospitalAdmin Today
+PASS interactive card count matches HospitalAdmin CheckedIn
+PASS interactive card count matches HospitalAdmin Pending
+PASS interactive card count matches HospitalAdmin Open
+PASS interactive card count matches Receptionist Today
+PASS interactive card count matches Receptionist CheckedIn
+PASS interactive card count matches Receptionist All
+PASS interactive card count matches Receptionist Open
+PASS interactive card count matches Doctor Today
+PASS interactive card count matches Doctor CheckedIn
+PASS interactive card count matches Doctor All
+PASS interactive card count matches Doctor Open
+PASS website accepts desktop account password
+PASS website-issued OTP consumed by desktop; website accepts reset password
+PASS password reset revokes previous desktop session
+PASS visible controls rendered auth-preview.png
+PASS native logo control constructs
+PASS auth logo is at top left
+PASS visible controls rendered otp-preview.png
+PASS visible OTP resend countdown
+PASS OTP paste excludes letters
+PASS name paste excludes digits
+PASS ID paste excludes letters
+PASS password starts hidden
+PASS visible controls rendered patient-form-preview.png
+PASS phone Send code has no enabled action
+PASS visible controls rendered workspace-preview.png
+PASS dashboard cards render after database load
+PASS visible controls rendered staff-list-preview.png
+PASS dashboard card opens interactive record grid
+PASS visible controls rendered staff-editor.png
+PASS separate editor constructs Staff
+PASS editor modal navigation Staff
+PASS visible controls rendered patient-editor.png
+PASS separate editor constructs Patients
+PASS editor modal navigation Patients
+PASS visible controls rendered booking-editor.png
+PASS separate editor constructs Appointments
+PASS new record requires deliberate lookup selection Appointments
+PASS editor modal navigation Appointments
+PASS visible controls rendered consultation-editor.png
+PASS separate editor constructs Consultations
+PASS editor modal navigation Consultations
+PASS visible controls rendered prescription-editor.png
+PASS separate editor constructs Prescriptions
+PASS editor modal navigation Prescriptions
+PASS visible controls rendered task-editor.png
+PASS separate editor constructs Tasks
+PASS new record requires deliberate lookup selection Tasks
+PASS editor modal navigation Tasks
+RESULT 296 passed; 0 failed groups.

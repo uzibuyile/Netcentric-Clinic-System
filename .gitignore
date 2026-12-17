@@ -9,6 +9,7 @@
 [Bb]in/
 [Oo]bj/
 packages/
+TestResults/
 
 # Local configuration and secrets
 .env
@@ -18,9 +19,12 @@ secrets.*
 *.bak
 *.mdf
 *.ldf
+*.pdb
 
-# Test output
-**/Tests/artifacts/
+# Runtime and generated data
+**/App_Data/**
+**/Tests/artifacts/**
+**/Documentation/Audit-*/**
 
 # OS/editor files
 .DS_Store

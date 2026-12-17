@@ -1,0 +1,3 @@
+PASS website cold-start registers managed notification worker
+PASS disabling test fixture stops automatic worker registration
+RESULT 2 passed; 0 failed

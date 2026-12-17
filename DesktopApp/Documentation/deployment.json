@@ -1,0 +1,30 @@
+{
+  "Target": "C:\\Users\\224145388\\Downloads\\Clinic-Management-Systems.workspace\\clinic-manangement-desktop",
+  "SourceFiles": 130,
+  "PreservedChangedOriginals": [
+    "Home.Designer.cs",
+    "Login.Designer.cs",
+    "Login.resx",
+    "RecordsForm.Designer.cs",
+    "StyleForm.Designer.cs"
+  ],
+  "DeployedFiles": 34,
+  "OriginalBackup": "C:\\Users\\224145388\\.codex\\.chatgpt-projects\\g-p-6adb208d560c8191a62335dc5c0d2ca7\\desktop-implementation\\pre-install-original",
+  "Legacy": "C:\\Users\\224145388\\Downloads\\Clinic-Management-Systems.workspace\\clinic-manangement-desktop\\Legacy\\Before-2026-11-02",
+  "ClinicSqlExecuted": false,
+  "WebsiteSourceModified": false,
+  "DebugBuildPassed": true,
+  "ReleaseBuildPassed": true,
+  "DeployedUiVerificationPassed": true,
+  "FullSuitePassed": 296,
+  "FormsValidationRefinement": {
+    "DialogChecks": 104,
+    "WorkflowChecks": 296,
+    "VisualStudioLaunchPassed": true,
+    "Evidence": "Verification-2026-11-02/Forms-validation",
+    "ModuleUiChecks": 239,
+    "AuthLayoutChecks": 42,
+    "ActiveSourceFiles": 32,
+    "Date": "2026-11-02"
+  }
+}

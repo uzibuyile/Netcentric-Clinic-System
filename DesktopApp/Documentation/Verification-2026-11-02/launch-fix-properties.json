@@ -1,0 +1,11 @@
+{
+  "Properties": {
+    "OutputType": "WinExe",
+    "DebugType": "full",
+    "DebugSymbols": "true",
+    "StartAction": "Project",
+    "StartupObject": "ReservoirHillsClinic.Program",
+    "TargetPath": "C:\\Users\\224145388\\Downloads\\Clinic-Management-Systems.workspace\\clinic-manangement-desktop\\bin\\Debug\\ISTN3AS Front-End Implementation.exe",
+    "PlatformTarget": "AnyCPU"
+  }
+}

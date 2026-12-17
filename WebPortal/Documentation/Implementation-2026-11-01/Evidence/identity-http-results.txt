@@ -1,0 +1,11 @@
+PASS ASP.NET Identity cookie issued
+PASS Identity cookie HttpOnly
+PASS legacy session alone cannot authenticate
+PASS patient denied staff account overview
+PASS patient SMS preference available
+PASS patient SMS preference persisted
+PASS account disable invalidates Identity cookie
+PASS contact change reaches shared verification
+PASS contact change committed
+PASS old contact removed after proof
+RESULT 10 passed; 0 failed

@@ -1,0 +1,2 @@
+No arguments: usage printed, exit code 2.
+No configured owned DB with --accounts: environment rejected before fixture writes, exit code 2.

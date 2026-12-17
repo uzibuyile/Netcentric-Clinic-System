@@ -1,0 +1,7 @@
+{
+  "Server": "(localdb)\\MSSQLLocalDB",
+  "ExternalEmail": false,
+  "Synthetic": true,
+  "Database": "ClinicDesktopTest_20261102115312980",
+  "Retained": true
+}

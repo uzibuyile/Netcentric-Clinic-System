@@ -1,0 +1,43 @@
+/* Outcomes are readable text, not another card inside the form. */
+body .auth-feedback,
+body .alert-danger,
+body .alert-success,
+body .alert-info,
+body .validation-summary,
+body .form-status,
+body .form-feedback {
+    margin: 0 0 1.25rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    font-weight: 500;
+    line-height: 1.55;
+}
+body .auth-feedback-error,
+body .alert-danger,
+body .form-status-error,
+body .feedback-error { color: #b42318; }
+body .auth-feedback-success,
+body .alert-success,
+body .form-status-success,
+body .feedback-success { color: #176c3a; }
+body .alert-info,
+body .feedback-info { color: #365168; }
+body .auth-feedback:focus,
+body .form-feedback:focus,
+body .form-status:focus { outline: none; }
+body .validation-summary ul { margin: .35rem 0 0; padding-left: 1.25rem; }
+
+/* Development token is visible above the input, without a nested card. */
+body .development-otp strong {
+    display: block;
+    margin: .25rem 0;
+    color: #16324f;
+    font-size: 1.75rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .2em;
+}
+body .development-otp > span { display: block; font-size: .875rem; }

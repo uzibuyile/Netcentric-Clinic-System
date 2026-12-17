@@ -1,0 +1,142 @@
+SUITE --accounts
+PASS shared PBKDF2 password verifies
+PASS wrong password denied
+PASS unsupported password scheme denied
+PASS malformed hash denied
+PASS Patient verified cellphone login
+PASS Patient normalized email login
+PASS Doctor verified cellphone login
+PASS Doctor normalized email login
+PASS dual profile opens staff first
+PASS patient disable leaves staff eligible
+PASS Receptionist verified cellphone login
+PASS Receptionist normalized email login
+PASS HospitalAdmin verified cellphone login
+PASS HospitalAdmin normalized email login
+PASS SystemAdmin verified cellphone login
+PASS SystemAdmin normalized email login
+PASS unverified contact cannot sign in
+PASS unverified contact cannot reset
+PASS pending staff can begin activation
+PASS OTP durable before verification
+PASS 60-second resend limit
+PASS OTP wrong attempt 1
+PASS OTP wrong attempt 2
+PASS OTP wrong attempt 3
+PASS OTP wrong attempt 4
+PASS OTP wrong attempt 5
+PASS five OTP attempts exhaust challenge
+PASS activation consumes OTP atomically
+PASS used OTP rejected
+PASS activated shared staff password works
+PASS password change invalidates pending OTP
+PASS password change invalidates prior workspace
+PASS bad password 1
+PASS bad password 2
+PASS bad password 3
+PASS bad password 4
+PASS bad password 5
+PASS five failures create shared 15-minute lock
+PASS correct password blocked during lockout
+PASS login works after lock expiry
+PASS expired OTP denied
+PASS old contact remains until verification
+PASS contact change accepted with OTP
+PASS old contact no longer signs in
+PASS verified replacement signs in
+PASS contact change invalidates old session
+PASS ten sends per shared account purpose hour
+PASS no patient files created online
+RESULT 48 passed; 0 failed
+SUITE --booking
+PASS doctor selection reads person names
+PASS patient books shared appointment
+PASS identical booking retry returns same record
+PASS changed payload cannot reuse request key
+PASS overlapping doctor booking rejected
+PASS overlapping patient booking rejected
+PASS availability excludes overlap and permits adjacent start
+PASS reschedule can select its original slot
+PASS patient reschedules with rowversion
+PASS stale reschedule rejected
+PASS stale cancellation rejected
+PASS other patient cannot cancel
+PASS other patient cannot read
+PASS patient cancels current revision
+PASS cancelled appointment releases slot
+PASS shared event table records booking lifecycle
+PASS canonical status vocabulary
+PASS doctor can book care as patient
+PASS doctor's own care blocks their provider availability
+PASS provider booking overlapping own patient care rejected
+PASS adjacent doctor work allowed
+PASS patient preview excludes person's provider appointment
+PASS patient booking overlapping provider work rejected
+PASS concurrent conflicting requests save exactly one
+PASS OpeningHours closure removes all candidates
+PASS Missed records do not block shared overlap check
+PASS deleted person omitted from doctor list
+RESULT 27 passed; 0 failed
+SUITE --public
+PASS catalogue reads canonical ServiceId
+PASS catalogue preserves department and duration
+PASS inactive services excluded
+PASS canonical services returned without fallback
+PASS contact identity returned
+PASS contact text round trips as parameters
+PASS contact avoids identity and network collection
+PASS public contact validator rejects invalid email
+PASS public contact name rejects digits
+PASS public contact name preserves accents and apostrophes
+PASS public contact name requires a letter
+PASS hospital admin sees stored request summary
+PASS request summary omits reason and decision note
+PASS Patient denied request summaries
+PASS Doctor denied request summaries
+PASS Receptionist denied request summaries
+PASS SystemAdmin denied request summaries
+PASS patient directory remains shared-view compatible
+PASS staff directory remains shared-view compatible
+RESULT 19 passed; 0 failed
+SUITE --notifications
+PASS queue uses canonical Notification
+PASS queue uses verified shared contact
+PASS repeat queue is idempotent
+PASS opt-out queued as Suppressed
+PASS changed preference suppresses pending notification
+PASS provider success is Submitted not Delivered
+PASS submitted message not sent twice
+PASS SMS authentication error is specific
+PASS SMS rate-limit error is specific
+PASS SMS rejected-message error is specific
+PASS SMS unavailable error is specific
+PASS SMS unexpected HTTP error preserves status
+PASS configured SMS provider is wired
+PASS missing API keys do not report mock delivery
+PASS readiness detects absent SMS credentials locally
+PASS managed cycle waits without burning pending retries
+PASS managed cycle remains idempotent while waiting for keys
+PASS managed maintenance queues next-day reminder without API keys
+PASS managed reminder cycle does not duplicate the reminder
+PASS hosted worker registers with host
+PASS hosted worker executes a cycle
+PASS hosted worker prevents overlapping cycles
+PASS graceful stop waits for active cycle
+PASS finishing cycle unregisters stopped worker
+PASS stopped worker does not execute future ticks
+PASS repeated stop unregisters only once
+PASS shutdown disposes recurring timer
+PASS recurring timer is wired to execute a cycle
+PASS hosted cycle failures are protected and logged
+PASS synthetic configuration disables automatic hosted worker
+PASS provider failure is retriable
+PASS future retry not claimed early
+PASS maintenance fails exhausted lease
+PASS stale worker cannot complete a newer attempt
+PASS unverified contact suppresses queued message
+PASS unverified contact does not receive new message
+PASS maintenance runs without old OTP tables
+RESULT 37 passed; 0 failed
+SUITES 4 passed; 0 failed
+Removed owned synthetic database ClinicWebsiteTest_20261101063153569. Clinic database not targeted.
+Logs: C:\Users\224145388\.codex\.chatgpt-projects\g-p-6adb208d560c8191a62335dc5c0d2ca7\account-experience-work\regression

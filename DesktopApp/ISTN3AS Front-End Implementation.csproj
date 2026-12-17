@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)'==''">Debug</Configuration>
+    <Platform Condition="'$(Platform)'==''">AnyCPU</Platform>
+    <ProjectGuid>{87082323-1F33-4BCA-A79D-7629FA935E0C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ReservoirHillsClinic</RootNamespace>
+    <AssemblyName>ISTN3AS Front-End Implementation</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <LangVersion>7.3</LangVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize Condition="'$(Configuration)'=='Release'">true</Optimize>
+    <WarningLevel>4</WarningLevel>
+    <StartupObject>ReservoirHillsClinic.Program</StartupObject>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <StartAction>Project</StartAction>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.AspNet.Identity.Core">
+      <HintPath>lib\Microsoft.AspNet.Identity.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>lib\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Native\AccountScreens.cs" />
+    <Compile Include="Native\AppointmentStore.cs" />
+    <Compile Include="Native\ArchiveStore.cs" />
+    <Compile Include="Native\Authentication.cs" />
+    <Compile Include="Native\AuthForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Native\AuthLayout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Native\ClinicalStore.cs" />
+    <Compile Include="Native\Editors.cs" />
+    <Compile Include="Native\Infrastructure.cs" />
+    <Compile Include="Native\InputValidation.cs" />
+    <Compile Include="Native\Modules.cs" />
+    <Compile Include="Native\OperationsStore.cs" />
+    <Compile Include="Native\PeopleStore.cs" />
+    <Compile Include="Native\Program.cs" />
+    <Compile Include="Native\ReportsStore.cs" />
+    <Compile Include="Native\Theme.cs" />
+    <Compile Include="Native\WorkspaceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Security\AccountFailureText.cs" />
+    <Compile Include="Security\AccountProfileStore.cs" />
+    <Compile Include="Security\AccountStore.cs" />
+    <Compile Include="Security\AppointmentEmailTemplates.cs" />
+    <Compile Include="Security\BrevoEmailSender.cs" />
+    <Compile Include="Security\IdentityAccountStore.cs" />
+    <Compile Include="Security\IEmailSender.cs" />
+    <Compile Include="Security\NotificationOutbox.cs" />
+    <Compile Include="Security\OtpEmailDelivery.cs" />
+    <Compile Include="Security\PasswordPolicy.cs" />
+    <Compile Include="Security\PhoneNumberNormalizer.cs" />
+    <Compile Include="Security\SchedulingPolicy.cs" />
+    <Compile Include="Security\SharedOtp.cs" />
+    <Compile Include="Security\SharedPassword.cs" />
+    <Compile Include="Security\SouthAfricanIdentityValidator.cs" />
+    <EmbeddedResource Include="Assets\Logo.svg">
+      <LogicalName>Clinic.Logo.svg</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Assets\Clinic.jpg">
+      <LogicalName>Clinic.Clinic.jpg</LogicalName>
+    </EmbeddedResource>
+    <None Include="App.config" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugType>full</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <DebugType>pdbonly</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

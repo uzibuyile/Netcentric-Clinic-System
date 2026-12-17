@@ -1,0 +1,144 @@
+{
+  "WebsiteModified": false,
+  "DialogChecks": 104,
+  "WorkflowChecks": 296,
+  "ModuleUiChecks": 239,
+  "VisualStudioLaunched": true,
+  "DebugBuildPassed": true,
+  "ReleaseBuildPassed": true,
+  "ExternalEmailSent": false,
+  "AuthLayoutChecks": 42,
+  "ActiveSourceFiles": 32,
+  "Files": [
+    {
+      "File": "Native\\AccountScreens.cs",
+      "SHA256": "50E75B43CA0A32326958842F279AFB45DC2443C5AF56A7FA9955C2336C87A2DE"
+    },
+    {
+      "File": "Native\\AppointmentStore.cs",
+      "SHA256": "DA0D6F077F542CEBF11020E4E58D4E9BF06998C1726D4FC65037F1CD9FCC31A3"
+    },
+    {
+      "File": "Native\\ArchiveStore.cs",
+      "SHA256": "CEF68A9FAF78933E70800AD13FADFE4046EC5BFD9B7128FAAB00AA7D7355B0D5"
+    },
+    {
+      "File": "Native\\Authentication.cs",
+      "SHA256": "7452C99BA1F3620EEB1F8CA4237325DDE5EA79DFAEAFEA6A587D73C877B18A3E"
+    },
+    {
+      "File": "Native\\AuthForm.cs",
+      "SHA256": "E6E54FF72974A610AB28B3A7B2B58C22D3947E2D8B0E960FF4B7069F29935934"
+    },
+    {
+      "File": "Native\\AuthLayout.cs",
+      "SHA256": "CE9BEA131E18DEF22AD3712544987C771F98F3052E4D1654ACF0B88EF12699E9"
+    },
+    {
+      "File": "Native\\ClinicalStore.cs",
+      "SHA256": "16701076F63E79EDAC9D93A649F630C0A125D81A1BAF7AB59A4B21B70547D440"
+    },
+    {
+      "File": "Native\\Editors.cs",
+      "SHA256": "13B997563AAEBCE09144B1249389BD3E531DAAD195D03B0F48DF72EB7B403FF2"
+    },
+    {
+      "File": "Native\\Infrastructure.cs",
+      "SHA256": "BE263950093792EC30DB8F92604ADE7361CEBACC9FDC6C24EB46953D6E158040"
+    },
+    {
+      "File": "Native\\InputValidation.cs",
+      "SHA256": "9C46D403D82914FA4D187CFA2A8679FECC1F343DE040F2674A82A35FA85AF1A0"
+    },
+    {
+      "File": "Native\\Modules.cs",
+      "SHA256": "2098CCE80461A7729DF4A850B3C584DB39BADD318DB9D2D60654A5A1A3DB6F19"
+    },
+    {
+      "File": "Native\\OperationsStore.cs",
+      "SHA256": "A31AACB4AA3BA4B0728D1C1B3BD17784325D4F752E8F2C186A6B550EC0B6E991"
+    },
+    {
+      "File": "Native\\PeopleStore.cs",
+      "SHA256": "B477FA1D9BFA53C32AE6581258F335E7FECE0A54FD88ADD9F982C699F9A154B9"
+    },
+    {
+      "File": "Native\\Program.cs",
+      "SHA256": "0C9A14C633352459C6B6706E6A56F293B31542513E6F8C3E170C2FC252EB7BD8"
+    },
+    {
+      "File": "Native\\ReportsStore.cs",
+      "SHA256": "8D4243E2B054004DB17F1FC5C72779C3906BE908CFE115F61ECA8352E798509E"
+    },
+    {
+      "File": "Native\\Theme.cs",
+      "SHA256": "8818A3239823544E574A137D4D083FAF86FB6F4CE8C32FDB22150A82634CE598"
+    },
+    {
+      "File": "Native\\WorkspaceForm.cs",
+      "SHA256": "657600A1597B41042B83FA827692FEBF202774EF0FCE15379FE7D1C0861285E1"
+    },
+    {
+      "File": "Security\\AccountFailureText.cs",
+      "SHA256": "1122253F96EC03F74B2AE0AA8D0EE190268FBBC3B99A82C074B51D02F7B12598"
+    },
+    {
+      "File": "Security\\AccountProfileStore.cs",
+      "SHA256": "C019319675B21BFC0845E52D51A97B809871C2DF8270454FA6175E7680C73CBF"
+    },
+    {
+      "File": "Security\\AccountStore.cs",
+      "SHA256": "B7A56B124B1929EEDA6BFC8224101980517860FC65875891DEB893DE36E0546D"
+    },
+    {
+      "File": "Security\\AppointmentEmailTemplates.cs",
+      "SHA256": "F2BC636DE312DDE333041107B4473650FEB027DD3E79BB273A58548735CE6773"
+    },
+    {
+      "File": "Security\\BrevoEmailSender.cs",
+      "SHA256": "A907AC18CDAD9F7F28860022A528F5D2981CE2E302496397471C6335B2443B5D"
+    },
+    {
+      "File": "Security\\IdentityAccountStore.cs",
+      "SHA256": "004C885628A89B68A61EA29966C76914EBAFF4D64FACFB9CDEF92790C5178D57"
+    },
+    {
+      "File": "Security\\IEmailSender.cs",
+      "SHA256": "33EC8265FDCC85CBD4DEA01DE4F50C60CB329C0196D3E9F65FA7150711BBF873"
+    },
+    {
+      "File": "Security\\NotificationOutbox.cs",
+      "SHA256": "A9EFE756352F4F598CFAB81083DBD0562A69D3BCD66FF63CC0B12E1E0582D1AC"
+    },
+    {
+      "File": "Security\\OtpEmailDelivery.cs",
+      "SHA256": "C97D15F49CF0E0F943393584E64ACFC0DD0C5DB6898A1049867ABA637E8DC161"
+    },
+    {
+      "File": "Security\\PasswordPolicy.cs",
+      "SHA256": "5198CEE00C61603B2B97CDE36C63341B72DB9F6B9412000F209D5A8B1CB89A5F"
+    },
+    {
+      "File": "Security\\PhoneNumberNormalizer.cs",
+      "SHA256": "63C9E0D3A8EE029B4A54D6E09D5CD9F87701FCE27B51353FA35B1BCC3F24C480"
+    },
+    {
+      "File": "Security\\SchedulingPolicy.cs",
+      "SHA256": "0EEA8D8C5DE0F9C8B313E90FDD3F30A8BD4C82CDD04F235EF66BA4D53B2C25CA"
+    },
+    {
+      "File": "Security\\SharedOtp.cs",
+      "SHA256": "24CD73BD02F51F4B700DF19B3CED0B6529CB5E115415346FF21C6527AA39D2F1"
+    },
+    {
+      "File": "Security\\SharedPassword.cs",
+      "SHA256": "8F418F05CCE390B7BDEC95798752BE3B7ACDE05351A1270BF997225B5104DF9E"
+    },
+    {
+      "File": "Security\\SouthAfricanIdentityValidator.cs",
+      "SHA256": "2F131C7392597D9A75DECD24CE35E1E7A820963ABA54F2BF2CA73E13D89AE194"
+    }
+  ],
+  "Target": "C:\\Users\\224145388\\Downloads\\Clinic-Management-Systems.workspace\\clinic-manangement-desktop",
+  "ClinicSqlExecuted": false
+}

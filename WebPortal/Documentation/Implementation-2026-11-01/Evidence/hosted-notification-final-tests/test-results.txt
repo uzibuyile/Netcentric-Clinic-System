@@ -1,0 +1,40 @@
+SUITE --notifications
+PASS queue uses canonical Notification
+PASS queue uses verified shared contact
+PASS repeat queue is idempotent
+PASS opt-out queued as Suppressed
+PASS changed preference suppresses pending notification
+PASS provider success is Submitted not Delivered
+PASS submitted message not sent twice
+PASS SMS authentication error is specific
+PASS SMS rate-limit error is specific
+PASS SMS rejected-message error is specific
+PASS SMS unavailable error is specific
+PASS SMS unexpected HTTP error preserves status
+PASS configured SMS provider is wired
+PASS missing API keys do not report mock delivery
+PASS readiness detects absent SMS credentials locally
+PASS managed cycle waits without burning pending retries
+PASS managed cycle remains idempotent while waiting for keys
+PASS managed maintenance queues next-day reminder without API keys
+PASS managed reminder cycle does not duplicate the reminder
+PASS hosted worker registers with host
+PASS hosted worker executes a cycle
+PASS hosted worker prevents overlapping cycles
+PASS graceful stop waits for active cycle
+PASS finishing cycle unregisters stopped worker
+PASS stopped worker does not execute future ticks
+PASS repeated stop unregisters only once
+PASS shutdown disposes recurring timer
+PASS recurring timer is wired to execute a cycle
+PASS hosted cycle failures are protected and logged
+PASS synthetic configuration disables automatic hosted worker
+PASS provider failure is retriable
+PASS future retry not claimed early
+PASS maintenance fails exhausted lease
+PASS stale worker cannot complete a newer attempt
+PASS unverified contact suppresses queued message
+PASS unverified contact does not receive new message
+PASS maintenance runs without old OTP tables
+RESULT 37 passed; 0 failed
+SUITES 1 passed; 0 failed
