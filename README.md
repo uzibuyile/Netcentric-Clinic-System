@@ -1,0 +1,1 @@
+See the project overview, technology stack, setup guidance and contribution notes in this repository.
